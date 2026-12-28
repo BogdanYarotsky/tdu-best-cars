@@ -1,0 +1,1947 @@
+list,roads,scope,car,kit,events,place,place_low,place_high,gap
+tuned,all,A,Saleen S7 Twin-Turbo,3,84,1,1,1,0.0
+tuned,all,A,Koenigsegg CCR,3,84,2,2,3,3.2
+tuned,all,A,Koenigsegg CC8S,3,84,3,2,7,4.7
+tuned,all,A,Chrysler ME FOUR-TWELVE,0,84,4,3,9,5.5
+tuned,all,A,McLaren F1 GT,3,84,5,3,11,5.7
+tuned,all,A,McLaren F1,3,84,6,3,12,6.2
+tuned,all,A,Ferrari Enzo,3,84,7,3,12,6.8
+tuned,all,A,Pagani Zonda C12S,2,84,8,4,12,7.4
+tuned,all,A,McLaren F1 LM,3,84,9,4,12,7.5
+tuned,all,A,Cadillac Cien,0,84,10,5,12,7.7
+tuned,all,A,Pagani Zonda C12S Roadster,2,84,11,5,12,7.8
+tuned,all,A,McLaren F1 GTR,3,84,12,6,12,7.9
+tuned,all,A,Edonis,2,84,13,13,15,10.5
+tuned,all,A,Mercedes-Benz SLR McLaren,3,84,14,13,17,11.4
+tuned,all,A,Maserati MC12,3,84,15,13,17,11.5
+tuned,all,A,Lamborghini Murciélago Coupe,3,84,16,14,18,13.3
+tuned,all,A,Mercedes-Benz CLK GTR,3,84,17,14,18,13.6
+tuned,all,A,Lamborghini Murciélago Roadster,3,84,18,16,18,15.1
+tuned,all,A,Audi A4 Touring Car,0,84,19,19,19,19.0
+tuned,all,All,Saleen S7 Twin-Turbo,3,84,1,1,1,0.0
+tuned,all,All,Koenigsegg CCR,3,84,2,2,3,3.2
+tuned,all,All,Koenigsegg CC8S,3,84,3,2,7,4.7
+tuned,all,All,Chrysler ME FOUR-TWELVE,0,84,4,3,9,5.5
+tuned,all,All,McLaren F1 GT,3,84,5,3,11,5.7
+tuned,all,All,McLaren F1,3,84,6,3,12,6.2
+tuned,all,All,Ferrari Enzo,3,84,7,3,12,6.8
+tuned,all,All,Pagani Zonda C12S,2,84,8,4,14,7.4
+tuned,all,All,McLaren F1 LM,3,84,9,4,14,7.5
+tuned,all,All,Cadillac Cien,0,84,10,5,14,7.7
+tuned,all,All,Pagani Zonda C12S Roadster,2,84,11,5,14,7.8
+tuned,all,All,McLaren F1 GTR,3,84,12,6,14,7.9
+tuned,all,All,Farboud Supercharged GTS Prototype 2005,3,84,13,8,21,9.3
+tuned,all,All,TVR T440R,3,84,14,8,20,9.3
+tuned,all,All,Dodge Viper SRT 10,3,84,15,13,23,10.1
+tuned,all,All,Edonis,2,84,16,13,24,10.5
+tuned,all,All,RUF Rturbo,3,84,17,13,25,10.7
+tuned,all,All,Dodge Viper SRT-10 Coupe,2,84,18,13,26,10.9
+tuned,all,All,Mercedes-Benz SLR McLaren,3,84,19,13,29,11.4
+tuned,all,All,Maserati MC12,3,84,20,13,29,11.5
+tuned,all,All,Chevrolet Corvette Z06 Coupe,2,84,21,15,30,11.9
+tuned,all,All,RUF Rt 12,3,84,22,15,32,12.2
+tuned,all,All,TVR Sagaris,3,84,23,15,32,12.2
+tuned,all,All,Ascari KZ1,3,84,24,16,32,12.5
+tuned,all,All,Noble M400,3,84,25,17,33,12.7
+tuned,all,All,Spyker C8 Spyder T,3,84,26,19,36,13.1
+tuned,all,All,Lamborghini Murciélago Coupe,3,84,27,19,36,13.3
+tuned,all,All,Ford GT,3,84,28,19,37,13.6
+tuned,all,All,Mercedes-Benz CLK GTR,3,84,29,18,37,13.6
+tuned,all,All,TVR Tuscan S,3,84,30,21,37,13.7
+tuned,all,All,Chevrolet Corvette C6 Convertible,3,84,31,22,38,14.2
+tuned,all,All,Chevrolet Corvette C6 Coupe,3,84,32,22,39,14.4
+tuned,all,All,Jaguar XJ220,3,84,33,25,40,14.8
+tuned,all,All,Ferrari 575M Maranello,3,84,34,26,41,15.0
+tuned,all,All,Lamborghini Murciélago Roadster,3,84,35,26,42,15.1
+tuned,all,All,Lamborghini Diablo GT,3,84,36,26,42,15.2
+tuned,all,All,Noble M12 GTO-3R,3,84,37,28,47,15.8
+tuned,all,All,Noble M14,3,84,38,31,51,16.5
+tuned,all,All,Ferrari F430,3,84,39,32,52,16.6
+tuned,all,All,Volkswagen W12 Coupe,0,84,40,33,56,17.0
+tuned,all,All,Ferrari F40,0,84,41,34,56,17.3
+tuned,all,All,Lamborghini Gallardo Coupe,3,84,42,35,56,17.4
+tuned,all,All,Ferrari 288 GTO,3,84,43,37,58,17.6
+tuned,all,All,Ferrari F430 Spider,3,84,44,37,58,17.7
+tuned,all,All,RUF RGT,3,84,45,37,58,18.0
+tuned,all,All,Spyker C8 Spyder,3,84,46,37,58,18.0
+tuned,all,All,Ferrari 612 Scaglietti,3,84,47,37,58,18.0
+tuned,all,All,Ferrari Challenge Stradale,3,84,48,38,59,18.4
+tuned,all,All,Spyker C8 Laviolette,3,84,49,38,60,18.4
+tuned,all,All,RUF RK Spyder,3,84,50,38,60,18.4
+tuned,all,All,Caterham CSR 260,3,84,51,38,61,18.7
+tuned,all,All,Ford Shelby GR-1 Concept,0,84,52,39,61,18.8
+tuned,all,All,Lamborghini Gallardo SE,3,84,53,40,61,19.0
+tuned,all,All,Audi A4 Touring Car,0,84,54,40,61,19.0
+tuned,all,All,Shelby Cobra Daytona Coupe,3,84,55,40,71,19.1
+tuned,all,All,Ford Shelby Cobra Concept,0,84,56,40,61,19.2
+tuned,all,All,Lamborghini Countach 25th Anniversary,3,84,57,43,63,19.8
+tuned,all,All,Aston Martin V8 Vantage,3,84,58,43,63,19.9
+tuned,all,All,Ferrari 512 TR,3,84,59,48,64,20.5
+tuned,all,All,Lamborghini Gallardo Spyder,3,84,60,49,66,20.7
+tuned,all,All,Lotus Esprit V8,3,84,61,51,67,21.0
+tuned,all,All,Aston Martin Vanquish S,3,84,62,57,69,21.7
+tuned,all,All,Lotus Sport Exige 240R,3,84,63,57,69,22.1
+tuned,all,All,Aston Martin DB9 Coupe,3,84,64,59,74,22.8
+tuned,all,All,Cadillac CTS-V,3,84,65,60,75,22.9
+tuned,all,All,Aston Martin DB7 Zagato,2,84,66,60,75,23.0
+tuned,all,All,Maserati GranSport,3,84,67,61,75,23.2
+tuned,all,All,Cadillac XLR-V,3,84,68,62,75,23.5
+tuned,all,All,Ford Mustang GT-R Concept,0,84,69,62,78,23.8
+tuned,all,All,Maserati Spyder Cambiocorsa,3,84,70,64,78,24.6
+tuned,all,All,Mercedes-Benz CLS 55 AMG,3,84,71,64,78,24.6
+tuned,all,All,Mercedes-Benz CLK DTM AMG,0,84,72,64,78,24.9
+tuned,all,All,Saleen S281 Extreme Coupe,0,84,73,64,78,24.9
+tuned,all,All,Aston Martin DB9 Volante,3,84,74,64,80,25.1
+tuned,all,All,Maserati Spyder 90th Anniversary,3,84,75,66,81,25.5
+tuned,all,All,NISSAN Skyline GTR R34,3,84,76,69,84,26.0
+tuned,all,All,Lamborghini Miura P400SV,3,84,77,69,81,26.0
+tuned,all,All,Jaguar XKR Coupe,3,84,78,69,84,26.3
+tuned,all,All,Alfa Romeo 8c Competizione,0,84,79,74,91,27.5
+tuned,all,All,Mercedes-Benz SL 65 AMG,1,84,80,74,91,27.5
+tuned,all,All,Volkswagen W12 Roadster,0,84,81,74,93,27.9
+tuned,all,All,Wiesmann Roadster MF3,3,84,82,78,93,28.6
+tuned,all,All,Cadillac Sixteen,0,84,83,78,93,28.7
+tuned,all,All,Audi RS4 quattro Saloon,3,84,84,78,93,28.8
+tuned,all,All,Chrysler 300C SRT-8,3,84,85,79,95,28.9
+tuned,all,All,Pontiac GTO,3,84,86,79,95,28.9
+tuned,all,All,Mercedes-Benz CLK 55 AMG,3,84,87,79,96,29.2
+tuned,all,All,Chrysler Crossfire SRT6 Coupe,3,84,88,79,96,29.3
+tuned,all,All,Lotus Elise R,3,84,89,79,96,29.4
+tuned,all,All,Chrysler Firepower Concept car,0,84,90,79,96,29.8
+tuned,all,All,"Alfa Romeo GT, stage 3 350 hp",0,84,91,79,96,30.0
+tuned,all,All,Holden Efijy Concept,0,84,92,81,96,30.0
+tuned,all,All,Ferrari 250 GTO,3,84,93,81,97,30.4
+tuned,all,All,Ford Mustang GT Convertible,3,84,94,85,97,31.4
+tuned,all,All,Ford Mustang GT Coupe,3,84,94,85,97,31.4
+tuned,all,All,Audi S6,3,84,96,87,97,31.6
+tuned,all,All,Lexus LS 600h L,3,84,97,93,101,32.7
+tuned,all,All,NISSAN 350Z NISMO R-Tune Power,0,84,98,97,106,34.4
+tuned,all,All,Saleen S281 Supercharged Speedster,0,84,99,97,106,34.4
+tuned,all,All,Saleen S281 Supercharged Coupe,0,84,100,97,107,34.7
+tuned,all,All,Saleen S281 Supercharged Convertible,0,84,101,97,108,34.9
+tuned,all,All,Ferrari 308 GTS Quattrovalvole,3,84,102,98,112,36.1
+tuned,all,All,Audi A6 4.2 quattro,3,84,103,98,112,36.5
+tuned,all,All,"Alfa Romeo GT, stage 2 300 hp",0,84,104,97,112,36.6
+tuned,all,All,Lexus LS 460 L,3,84,105,98,113,36.7
+tuned,all,All,Mercedes-Benz SLK 55 AMG Performance Package,0,84,106,98,115,36.8
+tuned,all,All,Lexus SC 430,3,84,107,100,118,37.3
+tuned,all,All,Dodge Challenger RT,3,84,108,101,118,37.4
+tuned,all,All,Audi TT quattro sport,2,84,109,102,118,37.8
+tuned,all,All,NISSAN 350Z Roadster 2004,3,84,110,102,119,38.0
+tuned,all,All,Jaguar XK Coupe,3,84,111,102,119,38.1
+tuned,all,All,Aston Martin DB4 GT Zagato,3,84,112,102,127,38.8
+tuned,all,All,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",3,84,113,105,122,39.4
+tuned,all,All,NISSAN 350Z NISMO R-Tune,0,84,114,106,123,39.4
+tuned,all,All,Ferrari Dino 246 GTS,3,84,115,106,123,39.4
+tuned,all,All,Lexus GS 450h,3,84,116,107,125,39.7
+tuned,all,All,Jaguar XK Convertible,3,84,117,107,124,39.9
+tuned,all,All,Ferrari Dino 246 GT,3,84,118,107,124,39.9
+tuned,all,All,"Alfa Romeo GT, stage 1 260 hp",0,84,119,110,127,40.6
+tuned,all,All,Mercedes-Benz SLK 55 AMG,0,84,120,112,130,41.0
+tuned,all,All,NISSAN 350Z NISMO S-Tune,0,84,121,112,132,41.4
+tuned,all,All,Dodge Charger Super Bee,3,84,122,112,132,41.4
+tuned,all,All,Chrysler Crossfire SRT6 Roadster,0,84,123,114,134,42.2
+tuned,all,All,AC 289,3,84,124,116,135,42.4
+tuned,all,All,Lexus IS 350,3,84,125,119,136,42.9
+tuned,all,All,Volkswagen Golf R32,3,84,126,119,136,43.0
+tuned,all,All,Audi A3 3.2 quattro DSG,3,84,127,119,136,43.2
+tuned,all,All,NISSAN 350Z Coupe,0,84,128,120,136,43.4
+tuned,all,All,Jaguar Type E Coupe,3,84,129,120,137,43.5
+tuned,all,All,Saleen S281 3 Valve Coupe,0,84,130,120,137,43.7
+tuned,all,All,Audi S4 Cabriolet,3,84,131,121,137,44.0
+tuned,all,All,Saleen S281 3 Valve Convertible,0,84,132,121,137,44.2
+tuned,all,All,Saturn Sky,3,84,133,123,138,44.4
+tuned,all,All,Chevrolet Corvette Stingray Convertible 1971,3,84,134,123,138,44.5
+tuned,all,All,Alfa Romeo GT 240 hp,0,84,135,125,138,45.3
+tuned,all,All,Shelby GT500,3,84,136,125,138,45.4
+tuned,all,All,Chevrolet Corvette C1 1957,3,84,137,130,138,46.5
+tuned,all,All,Saturn Curve,0,84,138,133,138,47.2
+tuned,all,All,Pontiac Firebird,3,84,139,139,142,51.4
+tuned,all,All,Pontiac Solstice,3,84,140,139,143,51.4
+tuned,all,All,Maserati 3500 GT,3,84,141,139,143,51.9
+tuned,all,All,Chevrolet Corvette Stingray 69,3,84,142,139,144,53.2
+tuned,all,All,Chevrolet Camaro Z-28,3,84,143,140,145,54.4
+tuned,all,All,Chevrolet SSR,3,84,144,142,145,56.0
+tuned,all,All,Mercedes-Benz 300 SL Gullwing,3,84,145,143,145,57.0
+tuned,all,B,Farboud Supercharged GTS Prototype 2005,3,84,1,1,5,0.0
+tuned,all,B,Dodge Viper SRT 10,3,84,2,1,6,0.7
+tuned,all,B,RUF Rturbo,3,84,3,1,8,1.3
+tuned,all,B,Dodge Viper SRT-10 Coupe,2,84,4,1,8,1.5
+tuned,all,B,Chevrolet Corvette Z06 Coupe,2,84,5,2,10,2.3
+tuned,all,B,RUF Rt 12,3,84,6,2,12,2.6
+tuned,all,B,Ascari KZ1,3,84,7,3,10,2.9
+tuned,all,B,Noble M400,3,84,8,3,11,3.1
+tuned,all,B,Spyker C8 Spyder T,3,84,9,5,12,3.5
+tuned,all,B,Ford GT,3,84,10,5,13,3.9
+tuned,all,B,Jaguar XJ220,3,84,11,8,16,5.0
+tuned,all,B,Lamborghini Diablo GT,3,84,12,9,18,5.4
+tuned,all,B,Noble M12 GTO-3R,3,84,13,10,19,6.0
+tuned,all,B,Noble M14,3,84,14,11,21,6.6
+tuned,all,B,Ferrari F430,3,84,15,11,22,6.7
+tuned,all,B,Volkswagen W12 Coupe,0,84,16,11,24,7.0
+tuned,all,B,Ferrari F40,0,84,17,12,24,7.3
+tuned,all,B,Lamborghini Gallardo Coupe,3,84,18,12,24,7.4
+tuned,all,B,Ferrari F430 Spider,3,84,19,13,24,7.7
+tuned,all,B,Ferrari Challenge Stradale,3,84,20,14,24,8.3
+tuned,all,B,Caterham CSR 260,3,84,21,14,24,8.6
+tuned,all,B,Ford Shelby GR-1 Concept,0,84,22,15,24,8.8
+tuned,all,B,Lamborghini Gallardo SE,3,84,23,16,24,8.9
+tuned,all,B,Ford Shelby Cobra Concept,0,84,24,16,24,9.1
+tuned,all,B,Mercedes-Benz CLK DTM AMG,0,84,25,25,25,14.3
+tuned,all,C,TVR T440R,3,84,1,1,1,0.0
+tuned,all,C,TVR Sagaris,3,84,2,2,5,2.6
+tuned,all,C,TVR Tuscan S,3,84,3,2,6,4.0
+tuned,all,C,Chevrolet Corvette C6 Convertible,3,84,4,2,6,4.5
+tuned,all,C,Chevrolet Corvette C6 Coupe,3,84,5,2,6,4.7
+tuned,all,C,Ferrari 575M Maranello,3,84,6,3,6,5.2
+tuned,all,C,Ferrari 288 GTO,3,84,7,7,10,7.6
+tuned,all,C,Spyker C8 Spyder,3,84,8,7,10,8.0
+tuned,all,C,Ferrari 612 Scaglietti,3,84,9,7,10,8.0
+tuned,all,C,Spyker C8 Laviolette,3,84,10,7,12,8.3
+tuned,all,C,Ferrari 512 TR,3,84,11,9,14,10.2
+tuned,all,C,Lamborghini Gallardo Spyder,3,84,12,10,14,10.5
+tuned,all,C,Aston Martin Vanquish S,3,84,13,11,14,11.3
+tuned,all,C,Lotus Sport Exige 240R,3,84,14,11,14,11.7
+tuned,all,C,Saleen S281 Extreme Coupe,0,84,15,15,17,14.3
+tuned,all,C,Alfa Romeo 8c Competizione,0,84,16,16,19,16.6
+tuned,all,C,Mercedes-Benz SL 65 AMG,1,84,17,16,19,16.6
+tuned,all,C,Volkswagen W12 Roadster,0,84,18,15,19,17.0
+tuned,all,C,Chrysler Firepower Concept car,0,84,19,16,19,18.8
+tuned,all,D,RUF RGT,3,84,1,1,4,0.0
+tuned,all,D,RUF RK Spyder,3,84,2,1,4,0.4
+tuned,all,D,Lamborghini Countach 25th Anniversary,3,84,3,1,5,1.5
+tuned,all,D,Aston Martin V8 Vantage,3,84,4,1,5,1.6
+tuned,all,D,Lotus Esprit V8,3,84,5,3,9,2.6
+tuned,all,D,Aston Martin DB9 Coupe,3,84,6,5,14,4.1
+tuned,all,D,Cadillac CTS-V,3,84,7,5,15,4.2
+tuned,all,D,Aston Martin DB7 Zagato,2,84,8,5,15,4.3
+tuned,all,D,Maserati GranSport,3,84,9,5,15,4.4
+tuned,all,D,Cadillac XLR-V,3,84,10,6,15,4.7
+tuned,all,D,Ford Mustang GT-R Concept,0,84,11,6,16,5.0
+tuned,all,D,Maserati Spyder Cambiocorsa,3,84,12,6,16,5.6
+tuned,all,D,Mercedes-Benz CLS 55 AMG,3,84,13,6,16,5.6
+tuned,all,D,Aston Martin DB9 Volante,3,84,14,6,16,6.0
+tuned,all,D,Maserati Spyder 90th Anniversary,3,84,15,8,16,6.4
+tuned,all,D,Jaguar XKR Coupe,3,84,16,11,19,7.0
+tuned,all,D,Wiesmann Roadster MF3,3,84,17,16,24,9.1
+tuned,all,D,Cadillac Sixteen,0,84,18,16,24,9.1
+tuned,all,D,Audi RS4 quattro Saloon,3,84,19,16,24,9.2
+tuned,all,D,Chrysler 300C SRT-8,3,84,20,17,24,9.3
+tuned,all,D,Mercedes-Benz CLK 55 AMG,3,84,21,17,24,9.5
+tuned,all,D,Chrysler Crossfire SRT6 Coupe,3,84,22,17,24,9.7
+tuned,all,D,Lotus Elise R,3,84,23,17,24,9.7
+tuned,all,D,Holden Efijy Concept,0,84,24,17,24,10.2
+tuned,all,D,Saleen S281 Supercharged Speedster,0,84,25,25,28,13.9
+tuned,all,D,Saleen S281 Supercharged Coupe,0,84,26,25,28,14.2
+tuned,all,D,Saleen S281 Supercharged Convertible,0,84,27,25,28,14.4
+tuned,all,D,Mercedes-Benz SLK 55 AMG Performance Package,0,84,28,25,28,15.9
+tuned,all,D,Mercedes-Benz SLK 55 AMG,0,84,29,29,30,19.5
+tuned,all,D,Chrysler Crossfire SRT6 Roadster,0,84,30,29,30,20.5
+tuned,all,E,NISSAN Skyline GTR R34,3,84,1,1,1,0.0
+tuned,all,E,Pontiac GTO,3,84,2,2,5,2.3
+tuned,all,E,"Alfa Romeo GT, stage 3 350 hp",0,84,3,2,6,3.2
+tuned,all,E,Ford Mustang GT Convertible,3,84,4,2,6,4.3
+tuned,all,E,Ford Mustang GT Coupe,3,84,4,2,6,4.3
+tuned,all,E,Audi S6,3,84,6,3,6,4.5
+tuned,all,E,NISSAN 350Z NISMO R-Tune Power,0,84,7,7,9,6.7
+tuned,all,E,Audi A6 4.2 quattro,3,84,8,7,11,8.4
+tuned,all,E,Lexus LS 460 L,3,84,9,7,12,8.5
+tuned,all,E,NISSAN 350Z Roadster 2004,3,84,10,8,15,9.6
+tuned,all,E,Jaguar XK Coupe,3,84,11,8,15,9.6
+tuned,all,E,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",3,84,12,9,16,10.6
+tuned,all,E,NISSAN 350Z NISMO R-Tune,0,84,13,10,16,10.7
+tuned,all,E,Lexus GS 450h,3,84,14,10,16,10.9
+tuned,all,E,Jaguar XK Convertible,3,84,15,10,16,11.0
+tuned,all,E,NISSAN 350Z NISMO S-Tune,0,84,16,12,21,12.3
+tuned,all,E,Lexus IS 350,3,84,17,15,21,13.4
+tuned,all,E,NISSAN 350Z Coupe,0,84,18,16,21,13.9
+tuned,all,E,Saleen S281 3 Valve Coupe,0,84,19,16,21,14.1
+tuned,all,E,Audi S4 Cabriolet,3,84,20,16,21,14.3
+tuned,all,E,Saleen S281 3 Valve Convertible,0,84,21,16,21,14.5
+tuned,all,F,Lexus LS 600h L,3,84,1,1,2,0.0
+tuned,all,F,"Alfa Romeo GT, stage 2 300 hp",0,84,2,1,4,2.9
+tuned,all,F,Lexus SC 430,3,84,3,2,4,3.4
+tuned,all,F,Audi TT quattro sport,2,84,4,2,4,3.8
+tuned,all,F,"Alfa Romeo GT, stage 1 260 hp",0,84,5,5,7,5.9
+tuned,all,F,Volkswagen Golf R32,3,84,6,5,9,7.7
+tuned,all,F,Audi A3 3.2 quattro DSG,3,84,7,5,9,7.9
+tuned,all,F,Saturn Sky,3,84,8,6,10,8.8
+tuned,all,F,Alfa Romeo GT 240 hp,0,84,9,6,10,9.4
+tuned,all,F,Saturn Curve,0,84,10,8,10,10.9
+tuned,all,F,Pontiac Solstice,3,84,11,11,11,14.0
+tuned,all,F,Chevrolet SSR,3,84,12,12,12,17.5
+tuned,all,G,Shelby Cobra Daytona Coupe,3,84,1,1,2,0.0
+tuned,all,G,Lamborghini Miura P400SV,3,84,2,1,2,5.7
+tuned,all,G,Ferrari 250 GTO,3,84,3,3,3,9.4
+tuned,all,G,Ferrari 308 GTS Quattrovalvole,3,84,4,4,6,14.2
+tuned,all,G,Dodge Challenger RT,3,84,5,4,8,15.4
+tuned,all,G,Aston Martin DB4 GT Zagato,3,84,6,4,9,16.5
+tuned,all,G,Ferrari Dino 246 GTS,3,84,7,5,9,17.0
+tuned,all,G,Ferrari Dino 246 GT,3,84,8,5,10,17.4
+tuned,all,G,Dodge Charger Super Bee,3,84,9,6,11,18.7
+tuned,all,G,AC 289,3,84,10,8,12,19.5
+tuned,all,G,Jaguar Type E Coupe,3,84,11,9,13,20.5
+tuned,all,G,Chevrolet Corvette Stingray Convertible 1971,3,84,12,10,14,21.3
+tuned,all,G,Shelby GT500,3,84,13,11,14,22.0
+tuned,all,G,Chevrolet Corvette C1 1957,3,84,14,11,14,23.0
+tuned,all,G,Pontiac Firebird,3,84,15,15,17,27.0
+tuned,all,G,Maserati 3500 GT,3,84,16,15,18,27.5
+tuned,all,G,Chevrolet Corvette Stingray 69,3,84,17,15,18,28.6
+tuned,all,G,Chevrolet Camaro Z-28,3,84,18,16,19,29.6
+tuned,all,G,Mercedes-Benz 300 SL Gullwing,3,84,19,18,19,31.8
+tuned,enter,A,Saleen S7 Twin-Turbo,3,23,1,1,1,0.0
+tuned,enter,A,Koenigsegg CCR,3,23,2,2,4,2.8
+tuned,enter,A,Koenigsegg CC8S,3,23,3,2,8,4.2
+tuned,enter,A,Chrysler ME FOUR-TWELVE,0,23,4,2,10,4.8
+tuned,enter,A,McLaren F1 GT,3,23,5,3,12,5.3
+tuned,enter,A,McLaren F1,3,23,6,3,12,5.6
+tuned,enter,A,Ferrari Enzo,3,23,7,3,12,6.0
+tuned,enter,A,Pagani Zonda C12S,2,23,8,3,12,6.3
+tuned,enter,A,Pagani Zonda C12S Roadster,2,23,9,4,12,6.6
+tuned,enter,A,McLaren F1 LM,3,23,10,4,12,6.7
+tuned,enter,A,McLaren F1 GTR,3,23,11,5,12,7.1
+tuned,enter,A,Cadillac Cien,0,23,12,5,12,7.1
+tuned,enter,A,Edonis,2,23,13,13,15,9.5
+tuned,enter,A,Maserati MC12,3,23,14,13,17,9.9
+tuned,enter,A,Mercedes-Benz SLR McLaren,3,23,15,13,17,10.7
+tuned,enter,A,Lamborghini Murciélago Coupe,3,23,16,14,18,11.8
+tuned,enter,A,Mercedes-Benz CLK GTR,3,23,17,14,18,12.1
+tuned,enter,A,Lamborghini Murciélago Roadster,3,23,18,16,18,13.2
+tuned,enter,A,Audi A4 Touring Car,0,23,19,19,19,17.6
+tuned,enter,B,Farboud Supercharged GTS Prototype 2005,3,26,1,1,4,0.0
+tuned,enter,B,Dodge Viper SRT 10,3,26,2,1,6,0.7
+tuned,enter,B,Dodge Viper SRT-10 Coupe,2,26,3,1,8,1.4
+tuned,enter,B,RUF Rturbo,3,26,4,1,8,1.4
+tuned,enter,B,Chevrolet Corvette Z06 Coupe,2,26,5,2,10,2.3
+tuned,enter,B,RUF Rt 12,3,26,6,2,13,2.6
+tuned,enter,B,Ascari KZ1,3,26,7,3,10,2.8
+tuned,enter,B,Noble M400,3,26,8,3,11,3.0
+tuned,enter,B,Spyker C8 Spyder T,3,26,9,5,12,3.5
+tuned,enter,B,Ford GT,3,26,10,5,13,3.9
+tuned,enter,B,Jaguar XJ220,3,26,11,8,18,4.8
+tuned,enter,B,Lamborghini Diablo GT,3,26,12,9,19,5.2
+tuned,enter,B,Noble M12 GTO-3R,3,26,13,10,21,5.6
+tuned,enter,B,Ferrari F430,3,26,14,11,22,6.2
+tuned,enter,B,Noble M14,3,26,15,11,22,6.2
+tuned,enter,B,Volkswagen W12 Coupe,0,26,16,11,24,6.8
+tuned,enter,B,Lamborghini Gallardo Coupe,3,26,17,11,24,6.8
+tuned,enter,B,Ferrari F40,0,26,18,11,24,6.9
+tuned,enter,B,Ferrari F430 Spider,3,26,19,12,24,7.2
+tuned,enter,B,Ferrari Challenge Stradale,3,26,20,13,24,7.6
+tuned,enter,B,Caterham CSR 260,3,26,21,13,24,7.6
+tuned,enter,B,Lamborghini Gallardo SE,3,26,22,14,24,8.1
+tuned,enter,B,Ford Shelby GR-1 Concept,0,26,23,16,24,8.4
+tuned,enter,B,Ford Shelby Cobra Concept,0,26,24,16,24,8.6
+tuned,enter,B,Mercedes-Benz CLK DTM AMG,0,26,25,25,25,13.7
+tuned,enter,C,TVR T440R,3,22,1,1,1,0.0
+tuned,enter,C,TVR Sagaris,3,22,2,2,5,2.3
+tuned,enter,C,TVR Tuscan S,3,22,3,2,6,3.7
+tuned,enter,C,Chevrolet Corvette C6 Convertible,3,22,4,2,6,4.1
+tuned,enter,C,Chevrolet Corvette C6 Coupe,3,22,5,2,6,4.2
+tuned,enter,C,Ferrari 575M Maranello,3,22,6,3,7,5.0
+tuned,enter,C,Ferrari 288 GTO,3,22,7,6,10,7.0
+tuned,enter,C,Spyker C8 Spyder,3,22,8,7,11,7.4
+tuned,enter,C,Ferrari 612 Scaglietti,3,22,9,7,12,7.6
+tuned,enter,C,Spyker C8 Laviolette,3,22,10,7,12,7.8
+tuned,enter,C,Ferrari 512 TR,3,22,11,8,14,9.5
+tuned,enter,C,Lamborghini Gallardo Spyder,3,22,12,9,14,9.6
+tuned,enter,C,Lotus Sport Exige 240R,3,22,13,11,14,10.4
+tuned,enter,C,Aston Martin Vanquish S,3,22,14,11,14,10.9
+tuned,enter,C,Saleen S281 Extreme Coupe,0,22,15,15,17,13.2
+tuned,enter,C,Mercedes-Benz SL 65 AMG,1,22,16,15,18,15.2
+tuned,enter,C,Volkswagen W12 Roadster,0,22,17,15,19,15.5
+tuned,enter,C,Alfa Romeo 8c Competizione,0,22,18,16,19,15.7
+tuned,enter,C,Chrysler Firepower Concept car,0,22,19,17,19,17.6
+tuned,enter,D,RUF RGT,3,23,1,1,4,0.0
+tuned,enter,D,RUF RK Spyder,3,23,2,1,5,0.3
+tuned,enter,D,Lamborghini Countach 25th Anniversary,3,23,3,1,5,1.3
+tuned,enter,D,Aston Martin V8 Vantage,3,23,4,1,5,1.6
+tuned,enter,D,Lotus Esprit V8,3,23,5,2,10,2.2
+tuned,enter,D,Cadillac CTS-V,3,23,6,5,15,3.6
+tuned,enter,D,Aston Martin DB9 Coupe,3,23,7,5,14,4.0
+tuned,enter,D,Cadillac XLR-V,3,23,8,5,15,4.2
+tuned,enter,D,Maserati GranSport,3,23,9,5,15,4.2
+tuned,enter,D,Aston Martin DB7 Zagato,2,23,10,5,15,4.2
+tuned,enter,D,Ford Mustang GT-R Concept,0,23,11,6,16,4.7
+tuned,enter,D,Mercedes-Benz CLS 55 AMG,3,23,12,6,16,5.0
+tuned,enter,D,Maserati Spyder Cambiocorsa,3,23,13,6,16,5.3
+tuned,enter,D,Aston Martin DB9 Volante,3,23,14,7,17,5.8
+tuned,enter,D,Maserati Spyder 90th Anniversary,3,23,15,8,18,6.2
+tuned,enter,D,Jaguar XKR Coupe,3,23,16,11,19,6.4
+tuned,enter,D,Wiesmann Roadster MF3,3,23,17,14,24,7.7
+tuned,enter,D,Audi RS4 quattro Saloon,3,23,18,15,24,8.2
+tuned,enter,D,Lotus Elise R,3,23,19,16,24,8.5
+tuned,enter,D,Mercedes-Benz CLK 55 AMG,3,23,20,17,24,8.7
+tuned,enter,D,Chrysler Crossfire SRT6 Coupe,3,23,21,17,24,9.1
+tuned,enter,D,Chrysler 300C SRT-8,3,23,22,17,24,9.2
+tuned,enter,D,Cadillac Sixteen,0,23,23,17,24,9.2
+tuned,enter,D,Holden Efijy Concept,0,23,24,17,24,9.9
+tuned,enter,D,Saleen S281 Supercharged Speedster,0,23,25,25,28,13.1
+tuned,enter,D,Saleen S281 Supercharged Coupe,0,23,26,25,28,13.3
+tuned,enter,D,Saleen S281 Supercharged Convertible,0,23,27,25,28,13.5
+tuned,enter,D,Mercedes-Benz SLK 55 AMG Performance Package,0,23,28,25,28,15.3
+tuned,enter,D,Mercedes-Benz SLK 55 AMG,0,23,29,29,30,18.2
+tuned,enter,D,Chrysler Crossfire SRT6 Roadster,0,23,30,29,30,19.2
+tuned,enter,E,NISSAN Skyline GTR R34,3,25,1,1,1,0.0
+tuned,enter,E,Pontiac GTO,3,25,2,2,5,2.5
+tuned,enter,E,"Alfa Romeo GT, stage 3 350 hp",0,25,3,2,6,3.3
+tuned,enter,E,Ford Mustang GT Convertible,3,25,4,2,6,4.4
+tuned,enter,E,Ford Mustang GT Coupe,3,25,4,2,6,4.4
+tuned,enter,E,Audi S6,3,25,6,2,6,4.6
+tuned,enter,E,NISSAN 350Z NISMO R-Tune Power,0,25,7,7,9,6.7
+tuned,enter,E,Audi A6 4.2 quattro,3,25,8,7,11,8.5
+tuned,enter,E,Lexus LS 460 L,3,25,9,7,11,8.5
+tuned,enter,E,NISSAN 350Z Roadster 2004,3,25,10,8,15,9.6
+tuned,enter,E,Jaguar XK Coupe,3,25,11,8,15,9.7
+tuned,enter,E,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",3,25,12,10,16,10.7
+tuned,enter,E,NISSAN 350Z NISMO R-Tune,0,25,13,10,16,10.8
+tuned,enter,E,Lexus GS 450h,3,25,14,10,16,11.0
+tuned,enter,E,Jaguar XK Convertible,3,25,15,10,16,11.1
+tuned,enter,E,NISSAN 350Z NISMO S-Tune,0,25,16,12,21,12.3
+tuned,enter,E,Lexus IS 350,3,25,17,15,21,13.5
+tuned,enter,E,NISSAN 350Z Coupe,0,25,18,16,21,13.9
+tuned,enter,E,Saleen S281 3 Valve Coupe,0,25,19,16,21,14.1
+tuned,enter,E,Audi S4 Cabriolet,3,25,20,16,21,14.3
+tuned,enter,E,Saleen S281 3 Valve Convertible,0,25,21,16,21,14.5
+tuned,enter,F,Lexus LS 600h L,3,22,1,1,1,0.0
+tuned,enter,F,"Alfa Romeo GT, stage 2 300 hp",0,22,2,2,4,3.8
+tuned,enter,F,Lexus SC 430,3,22,3,2,4,4.0
+tuned,enter,F,Audi TT quattro sport,2,22,4,2,5,4.6
+tuned,enter,F,"Alfa Romeo GT, stage 1 260 hp",0,22,5,4,5,6.4
+tuned,enter,F,Volkswagen Golf R32,3,22,6,6,9,8.9
+tuned,enter,F,Audi A3 3.2 quattro DSG,3,22,7,6,9,8.9
+tuned,enter,F,Saturn Sky,3,22,8,6,10,9.6
+tuned,enter,F,Alfa Romeo GT 240 hp,0,22,9,6,10,9.9
+tuned,enter,F,Saturn Curve,0,22,10,8,10,11.6
+tuned,enter,F,Pontiac Solstice,3,22,11,11,11,14.3
+tuned,enter,F,Chevrolet SSR,3,22,12,12,12,17.6
+tuned,enter,G,Shelby Cobra Daytona Coupe,3,19,1,1,2,0.0
+tuned,enter,G,Lamborghini Miura P400SV,3,19,2,1,2,5.2
+tuned,enter,G,Ferrari 250 GTO,3,19,3,3,3,8.8
+tuned,enter,G,Ferrari 308 GTS Quattrovalvole,3,19,4,4,6,13.7
+tuned,enter,G,Dodge Challenger RT,3,19,5,4,8,15.1
+tuned,enter,G,Aston Martin DB4 GT Zagato,3,19,6,4,9,15.9
+tuned,enter,G,Ferrari Dino 246 GTS,3,19,7,5,9,16.5
+tuned,enter,G,Ferrari Dino 246 GT,3,19,8,5,9,16.8
+tuned,enter,G,Dodge Charger Super Bee,3,19,9,7,11,18.2
+tuned,enter,G,AC 289,3,19,10,9,13,19.2
+tuned,enter,G,Jaguar Type E Coupe,3,19,11,9,13,19.8
+tuned,enter,G,Chevrolet Corvette Stingray Convertible 1971,3,19,12,10,14,21.1
+tuned,enter,G,Shelby GT500,3,19,13,10,14,21.3
+tuned,enter,G,Chevrolet Corvette C1 1957,3,19,14,11,14,22.5
+tuned,enter,G,Pontiac Firebird,3,19,15,15,17,26.6
+tuned,enter,G,Maserati 3500 GT,3,19,16,15,17,26.6
+tuned,enter,G,Chevrolet Corvette Stingray 69,3,19,17,15,19,28.2
+tuned,enter,G,Chevrolet Camaro Z-28,3,19,18,17,19,29.2
+tuned,enter,G,Mercedes-Benz 300 SL Gullwing,3,19,19,17,19,30.7
+tuned,fast,A,Saleen S7 Twin-Turbo,3,36,1,1,2,0.0
+tuned,fast,A,Koenigsegg CCR,3,36,2,1,3,1.6
+tuned,fast,A,Koenigsegg CC8S,3,36,3,2,5,3.6
+tuned,fast,A,McLaren F1 GT,3,36,4,3,5,4.0
+tuned,fast,A,McLaren F1,3,36,5,3,6,5.2
+tuned,fast,A,Chrysler ME FOUR-TWELVE,0,36,6,4,8,6.1
+tuned,fast,A,Ferrari Enzo,3,36,7,6,11,7.4
+tuned,fast,A,Cadillac Cien,0,36,8,6,12,7.7
+tuned,fast,A,McLaren F1 LM,3,36,9,7,13,9.0
+tuned,fast,A,McLaren F1 GTR,3,36,10,7,13,9.1
+tuned,fast,A,Pagani Zonda C12S,2,36,11,7,13,9.2
+tuned,fast,A,Pagani Zonda C12S Roadster,2,36,12,8,14,9.7
+tuned,fast,A,Edonis,3,36,13,9,14,10.8
+tuned,fast,A,Mercedes-Benz SLR McLaren,3,36,14,11,15,11.5
+tuned,fast,A,Maserati MC12,3,36,15,14,16,13.4
+tuned,fast,A,Lamborghini Murciélago Coupe,3,36,16,15,18,15.3
+tuned,fast,A,Mercedes-Benz CLK GTR,3,36,17,16,18,15.7
+tuned,fast,A,Lamborghini Murciélago Roadster,3,36,18,16,18,17.4
+tuned,fast,A,Audi A4 Touring Car,0,36,19,19,19,22.1
+tuned,fast,All,Saleen S7 Twin-Turbo,3,36,1,1,2,0.0
+tuned,fast,All,Koenigsegg CCR,3,36,2,1,3,1.6
+tuned,fast,All,Koenigsegg CC8S,3,36,3,2,5,3.6
+tuned,fast,All,McLaren F1 GT,3,36,4,3,5,4.0
+tuned,fast,All,McLaren F1,3,36,5,3,6,5.2
+tuned,fast,All,Chrysler ME FOUR-TWELVE,0,36,6,4,8,6.1
+tuned,fast,All,Ferrari Enzo,3,36,7,6,11,7.4
+tuned,fast,All,Cadillac Cien,0,36,8,6,12,7.7
+tuned,fast,All,McLaren F1 LM,3,36,9,7,14,9.0
+tuned,fast,All,McLaren F1 GTR,3,36,10,7,14,9.1
+tuned,fast,All,Pagani Zonda C12S,2,36,11,7,14,9.2
+tuned,fast,All,Pagani Zonda C12S Roadster,2,36,12,8,16,9.7
+tuned,fast,All,TVR T440R,3,36,13,9,16,10.2
+tuned,fast,All,Edonis,3,36,14,9,17,10.8
+tuned,fast,All,Mercedes-Benz SLR McLaren,3,36,15,11,19,11.5
+tuned,fast,All,Farboud Supercharged GTS Prototype 2005,3,36,16,12,21,11.7
+tuned,fast,All,RUF Rturbo,3,36,17,14,21,12.4
+tuned,fast,All,Maserati MC12,3,36,18,15,25,13.4
+tuned,fast,All,Dodge Viper SRT 10,3,36,19,15,28,13.7
+tuned,fast,All,RUF Rt 12,3,36,20,17,30,14.2
+tuned,fast,All,Dodge Viper SRT-10 Coupe,2,36,21,17,30,14.6
+tuned,fast,All,Ascari KZ1,3,36,22,18,34,15.2
+tuned,fast,All,Lamborghini Murciélago Coupe,3,36,23,18,34,15.3
+tuned,fast,All,Chevrolet Corvette Z06 Coupe,2,36,24,18,34,15.5
+tuned,fast,All,Spyker C8 Spyder T,3,36,25,18,34,15.6
+tuned,fast,All,Jaguar XJ220,3,36,26,19,34,15.7
+tuned,fast,All,Mercedes-Benz CLK GTR,3,36,27,19,34,15.7
+tuned,fast,All,TVR Sagaris,3,36,28,19,34,15.7
+tuned,fast,All,Ferrari 575M Maranello,3,36,29,20,36,16.2
+tuned,fast,All,Lamborghini Diablo GT,3,36,30,20,34,16.3
+tuned,fast,All,Ford GT,3,36,31,22,36,16.9
+tuned,fast,All,TVR Tuscan S,3,36,32,22,36,16.9
+tuned,fast,All,Noble M400,3,36,33,22,40,17.4
+tuned,fast,All,Lamborghini Murciélago Roadster,3,36,34,22,40,17.4
+tuned,fast,All,Chevrolet Corvette C6 Convertible,3,36,35,31,46,19.1
+tuned,fast,All,Chevrolet Corvette C6 Coupe,3,36,36,31,46,19.2
+tuned,fast,All,Ferrari F430,3,36,37,33,48,19.4
+tuned,fast,All,Noble M14,3,36,38,33,48,19.6
+tuned,fast,All,Ferrari 612 Scaglietti,3,36,39,33,49,19.7
+tuned,fast,All,Volkswagen W12 Coupe,0,36,40,33,50,19.7
+tuned,fast,All,Lamborghini Gallardo Coupe,3,36,41,35,56,20.8
+tuned,fast,All,Ferrari F430 Spider,3,36,42,35,56,20.8
+tuned,fast,All,Ferrari 288 GTO,3,36,43,35,57,20.8
+tuned,fast,All,RUF RGT,3,36,44,35,59,21.2
+tuned,fast,All,Ford Shelby GR-1 Concept,0,36,45,35,59,21.3
+tuned,fast,All,Spyker C8 Spyder,3,36,46,35,59,21.3
+tuned,fast,All,Shelby Cobra Daytona Coupe,3,36,47,37,60,21.6
+tuned,fast,All,Spyker C8 Laviolette,3,36,48,37,59,21.7
+tuned,fast,All,Ferrari F40,0,36,49,39,59,22.0
+tuned,fast,All,Audi A4 Touring Car,0,36,50,40,59,22.1
+tuned,fast,All,RUF RK Spyder,3,36,51,41,60,22.2
+tuned,fast,All,Ferrari Challenge Stradale,3,36,52,41,60,22.2
+tuned,fast,All,Noble M12 GTO-3R,3,36,53,41,60,22.2
+tuned,fast,All,Ferrari 512 TR,3,36,54,41,60,22.7
+tuned,fast,All,Lamborghini Countach 25th Anniversary,3,36,55,41,60,23.1
+tuned,fast,All,Ford Shelby Cobra Concept,0,36,56,41,60,23.1
+tuned,fast,All,Lamborghini Gallardo SE,3,36,57,43,60,23.2
+tuned,fast,All,Aston Martin V8 Vantage,3,36,58,44,60,23.3
+tuned,fast,All,Aston Martin Vanquish S,3,36,59,44,60,23.4
+tuned,fast,All,Lamborghini Gallardo Spyder,3,36,60,51,62,24.5
+tuned,fast,All,Aston Martin DB9 Coupe,3,36,61,60,66,26.3
+tuned,fast,All,Lotus Esprit V8,3,36,62,60,66,26.3
+tuned,fast,All,Maserati GranSport,3,36,63,61,69,27.2
+tuned,fast,All,Aston Martin DB7 Zagato,2,36,64,61,70,27.4
+tuned,fast,All,Mercedes-Benz CLK DTM AMG,0,36,65,61,74,28.5
+tuned,fast,All,Aston Martin DB9 Volante,3,36,66,61,74,28.5
+tuned,fast,All,Maserati Spyder Cambiocorsa,3,36,67,63,75,29.0
+tuned,fast,All,Ford Mustang GT-R Concept,0,36,68,63,76,29.7
+tuned,fast,All,Lamborghini Miura P400SV,3,36,69,63,76,29.8
+tuned,fast,All,Caterham CSR 260,3,36,70,64,76,29.8
+tuned,fast,All,Cadillac CTS-V,3,36,71,64,77,30.0
+tuned,fast,All,Maserati Spyder 90th Anniversary,3,36,72,65,76,30.0
+tuned,fast,All,Cadillac XLR-V,3,36,73,65,78,30.5
+tuned,fast,All,Saleen S281 Extreme Coupe,0,36,74,65,79,31.0
+tuned,fast,All,Lotus Sport Exige 240R,3,36,75,67,79,31.2
+tuned,fast,All,Cadillac Sixteen,0,36,76,68,82,32.2
+tuned,fast,All,Mercedes-Benz CLS 55 AMG,3,36,77,73,82,32.6
+tuned,fast,All,Alfa Romeo 8c Competizione,0,36,78,73,83,32.8
+tuned,fast,All,Chrysler 300C SRT-8,3,36,79,74,86,33.5
+tuned,fast,All,Jaguar XKR Coupe,3,36,80,76,87,34.1
+tuned,fast,All,Volkswagen W12 Roadster,0,36,81,76,90,34.7
+tuned,fast,All,NISSAN Skyline GTR R34,3,36,82,76,90,34.7
+tuned,fast,All,Ferrari 250 GTO,3,36,83,78,91,35.3
+tuned,fast,All,Holden Efijy Concept,0,36,84,79,91,35.6
+tuned,fast,All,Chrysler Crossfire SRT6 Coupe,3,36,85,79,92,36.0
+tuned,fast,All,Pontiac GTO,3,36,86,79,92,36.1
+tuned,fast,All,Mercedes-Benz CLK 55 AMG,3,36,87,80,93,36.7
+tuned,fast,All,"Alfa Romeo GT, stage 3 350 hp",0,36,88,81,93,36.9
+tuned,fast,All,Audi RS4 quattro Saloon,3,36,89,81,94,37.2
+tuned,fast,All,Wiesmann Roadster MF3,3,36,90,81,94,37.3
+tuned,fast,All,Chrysler Firepower Concept car,0,36,91,83,96,37.4
+tuned,fast,All,Lotus Elise R,3,36,92,85,97,38.6
+tuned,fast,All,Mercedes-Benz SL 65 AMG,1,36,93,87,97,39.0
+tuned,fast,All,Audi S6,3,36,94,89,99,39.7
+tuned,fast,All,Ford Mustang GT Convertible,3,36,95,91,102,40.1
+tuned,fast,All,Ford Mustang GT Coupe,3,36,95,91,102,40.1
+tuned,fast,All,NISSAN 350Z NISMO R-Tune Power,0,36,97,92,102,40.8
+tuned,fast,All,Saleen S281 Supercharged Speedster,0,36,98,94,106,42.1
+tuned,fast,All,Ferrari 308 GTS Quattrovalvole,3,36,99,94,107,42.4
+tuned,fast,All,Saleen S281 Supercharged Convertible,0,36,100,95,108,42.6
+tuned,fast,All,Saleen S281 Supercharged Coupe,0,36,101,95,107,42.7
+tuned,fast,All,Mercedes-Benz SLK 55 AMG Performance Package,0,36,102,95,108,42.9
+tuned,fast,All,"Alfa Romeo GT, stage 2 300 hp",0,36,103,90,114,44.2
+tuned,fast,All,Audi TT quattro sport,3,36,104,98,114,44.2
+tuned,fast,All,Lexus SC 430,3,36,105,98,114,44.5
+tuned,fast,All,NISSAN 350Z Roadster 2004,3,36,106,98,114,44.9
+tuned,fast,All,Jaguar XK Coupe,3,36,107,99,115,45.0
+tuned,fast,All,Audi A6 4.2 quattro,3,36,108,102,116,45.6
+tuned,fast,All,Lexus LS 600h L,3,36,109,103,116,45.9
+tuned,fast,All,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",3,36,110,103,116,46.0
+tuned,fast,All,Ferrari Dino 246 GTS,3,36,111,103,116,46.2
+tuned,fast,All,Jaguar XK Convertible,3,36,112,103,117,46.5
+tuned,fast,All,NISSAN 350Z NISMO R-Tune,0,36,113,103,117,46.7
+tuned,fast,All,Ferrari Dino 246 GT,3,36,114,103,117,46.8
+tuned,fast,All,Dodge Challenger RT,3,36,115,107,120,47.8
+tuned,fast,All,Aston Martin DB4 GT Zagato,3,36,116,108,122,48.1
+tuned,fast,All,"Alfa Romeo GT, stage 1 260 hp",0,36,117,112,128,49.3
+tuned,fast,All,Volkswagen Golf R32,3,36,118,115,131,50.1
+tuned,fast,All,Dodge Charger Super Bee,3,36,119,115,132,50.4
+tuned,fast,All,Lexus LS 460 L,3,36,120,115,132,50.4
+tuned,fast,All,Mercedes-Benz SLK 55 AMG,0,36,121,116,133,50.8
+tuned,fast,All,Jaguar Type E Coupe,3,36,122,116,133,51.0
+tuned,fast,All,NISSAN 350Z NISMO S-Tune,0,36,123,117,133,51.1
+tuned,fast,All,Audi A3 3.2 quattro DSG,3,36,124,117,133,51.6
+tuned,fast,All,Chrysler Crossfire SRT6 Roadster,0,36,125,117,133,51.8
+tuned,fast,All,Audi S4 Cabriolet,3,36,126,117,133,51.9
+tuned,fast,All,Lexus IS 350,3,36,127,117,133,52.2
+tuned,fast,All,Saleen S281 3 Valve Coupe,0,36,128,117,133,52.2
+tuned,fast,All,NISSAN 350Z Coupe,0,36,129,118,134,52.5
+tuned,fast,All,Lexus GS 450h,3,36,130,118,134,52.6
+tuned,fast,All,Saleen S281 3 Valve Convertible,0,36,131,118,134,52.6
+tuned,fast,All,Saturn Sky,3,36,132,119,135,53.4
+tuned,fast,All,AC 289,3,36,133,121,136,53.6
+tuned,fast,All,Alfa Romeo GT 240 hp,0,36,134,129,137,55.3
+tuned,fast,All,Chevrolet Corvette C1 1957,3,36,135,132,137,55.9
+tuned,fast,All,Saturn Curve,0,36,136,133,137,56.6
+tuned,fast,All,Shelby GT500,3,36,137,134,138,57.6
+tuned,fast,All,Chevrolet Corvette Stingray Convertible 1971,3,36,138,137,139,60.1
+tuned,fast,All,Maserati 3500 GT,3,36,139,138,140,60.9
+tuned,fast,All,Pontiac Solstice,3,36,140,139,141,64.0
+tuned,fast,All,Pontiac Firebird,3,36,141,140,143,66.3
+tuned,fast,All,Chevrolet Camaro Z-28,3,36,142,141,145,68.6
+tuned,fast,All,Mercedes-Benz 300 SL Gullwing,3,36,143,141,145,69.1
+tuned,fast,All,Chevrolet Corvette Stingray 69,3,36,144,142,145,70.2
+tuned,fast,All,Chevrolet SSR,3,36,145,142,145,71.3
+tuned,fast,B,Farboud Supercharged GTS Prototype 2005,3,36,1,1,5,0.0
+tuned,fast,B,RUF Rturbo,3,36,2,1,5,0.7
+tuned,fast,B,Dodge Viper SRT 10,3,36,3,1,9,1.8
+tuned,fast,B,RUF Rt 12,3,36,4,2,10,2.2
+tuned,fast,B,Dodge Viper SRT-10 Coupe,2,36,5,2,10,2.6
+tuned,fast,B,Ascari KZ1,3,36,6,3,12,3.2
+tuned,fast,B,Chevrolet Corvette Z06 Coupe,2,36,7,3,12,3.4
+tuned,fast,B,Spyker C8 Spyder T,3,36,8,3,12,3.5
+tuned,fast,B,Jaguar XJ220,3,36,9,3,12,3.6
+tuned,fast,B,Lamborghini Diablo GT,3,36,10,4,12,4.1
+tuned,fast,B,Ford GT,3,36,11,6,12,4.7
+tuned,fast,B,Noble M400,3,36,12,6,15,5.1
+tuned,fast,B,Ferrari F430,3,36,13,12,18,7.0
+tuned,fast,B,Noble M14,3,36,14,12,18,7.1
+tuned,fast,B,Volkswagen W12 Coupe,0,36,15,12,19,7.2
+tuned,fast,B,Lamborghini Gallardo Coupe,3,36,16,13,22,8.1
+tuned,fast,B,Ferrari F430 Spider,3,36,17,13,22,8.1
+tuned,fast,B,Ford Shelby GR-1 Concept,0,36,18,13,23,8.6
+tuned,fast,B,Ferrari F40,0,36,19,15,23,9.3
+tuned,fast,B,Ferrari Challenge Stradale,3,36,20,16,23,9.4
+tuned,fast,B,Noble M12 GTO-3R,3,36,21,16,23,9.4
+tuned,fast,B,Ford Shelby Cobra Concept,0,36,22,16,23,10.3
+tuned,fast,B,Lamborghini Gallardo SE,3,36,23,18,23,10.3
+tuned,fast,B,Mercedes-Benz CLK DTM AMG,0,36,24,24,25,15.1
+tuned,fast,B,Caterham CSR 260,3,36,25,24,25,16.3
+tuned,fast,C,TVR T440R,3,36,1,1,1,0.0
+tuned,fast,C,TVR Sagaris,3,36,2,2,4,5.0
+tuned,fast,C,Ferrari 575M Maranello,3,36,3,2,5,5.5
+tuned,fast,C,TVR Tuscan S,3,36,4,2,6,6.1
+tuned,fast,C,Chevrolet Corvette C6 Convertible,3,36,5,4,9,8.0
+tuned,fast,C,Chevrolet Corvette C6 Coupe,3,36,6,4,9,8.2
+tuned,fast,C,Ferrari 612 Scaglietti,3,36,7,5,10,8.6
+tuned,fast,C,Ferrari 288 GTO,3,36,8,5,11,9.7
+tuned,fast,C,Spyker C8 Spyder,3,36,9,5,12,10.1
+tuned,fast,C,Spyker C8 Laviolette,3,36,10,7,13,10.4
+tuned,fast,C,Ferrari 512 TR,3,36,11,8,13,11.4
+tuned,fast,C,Aston Martin Vanquish S,3,36,12,9,13,12.0
+tuned,fast,C,Lamborghini Gallardo Spyder,3,36,13,11,13,13.0
+tuned,fast,C,Saleen S281 Extreme Coupe,0,36,14,14,16,18.9
+tuned,fast,C,Lotus Sport Exige 240R,3,36,15,14,16,19.1
+tuned,fast,C,Alfa Romeo 8c Competizione,0,36,16,14,17,20.5
+tuned,fast,C,Volkswagen W12 Roadster,0,36,17,16,17,22.2
+tuned,fast,C,Chrysler Firepower Concept car,0,36,18,18,19,24.7
+tuned,fast,C,Mercedes-Benz SL 65 AMG,1,36,19,18,19,26.2
+tuned,fast,D,RUF RGT,3,36,1,1,4,0.0
+tuned,fast,D,RUF RK Spyder,3,36,2,1,4,0.8
+tuned,fast,D,Lamborghini Countach 25th Anniversary,3,36,3,1,4,1.5
+tuned,fast,D,Aston Martin V8 Vantage,3,36,4,1,4,1.7
+tuned,fast,D,Aston Martin DB9 Coupe,3,36,5,5,9,4.1
+tuned,fast,D,Lotus Esprit V8,3,36,6,5,9,4.2
+tuned,fast,D,Maserati GranSport,3,36,7,5,11,4.9
+tuned,fast,D,Aston Martin DB7 Zagato,2,36,8,5,11,5.0
+tuned,fast,D,Aston Martin DB9 Volante,3,36,9,5,14,6.0
+tuned,fast,D,Maserati Spyder Cambiocorsa,3,36,10,7,14,6.4
+tuned,fast,D,Ford Mustang GT-R Concept,0,36,11,7,15,7.0
+tuned,fast,D,Cadillac CTS-V,3,36,12,8,15,7.2
+tuned,fast,D,Maserati Spyder 90th Anniversary,3,36,13,9,15,7.2
+tuned,fast,D,Cadillac XLR-V,3,36,14,9,16,7.7
+tuned,fast,D,Cadillac Sixteen,0,36,15,11,18,9.1
+tuned,fast,D,Mercedes-Benz CLS 55 AMG,3,36,16,14,18,9.4
+tuned,fast,D,Chrysler 300C SRT-8,3,36,17,15,20,10.1
+tuned,fast,D,Jaguar XKR Coupe,3,36,18,15,21,10.6
+tuned,fast,D,Holden Efijy Concept,0,36,19,17,23,11.8
+tuned,fast,D,Chrysler Crossfire SRT6 Coupe,3,36,20,17,24,12.2
+tuned,fast,D,Mercedes-Benz CLK 55 AMG,3,36,21,18,24,12.8
+tuned,fast,D,Audi RS4 quattro Saloon,3,36,22,19,24,13.2
+tuned,fast,D,Wiesmann Roadster MF3,3,36,23,19,24,13.2
+tuned,fast,D,Lotus Elise R,3,36,24,20,24,14.3
+tuned,fast,D,Saleen S281 Supercharged Speedster,0,36,25,25,28,17.2
+tuned,fast,D,Saleen S281 Supercharged Convertible,0,36,26,25,28,17.6
+tuned,fast,D,Saleen S281 Supercharged Coupe,0,36,27,25,28,17.7
+tuned,fast,D,Mercedes-Benz SLK 55 AMG Performance Package,0,36,28,25,28,17.8
+tuned,fast,D,Mercedes-Benz SLK 55 AMG,0,36,29,29,30,24.4
+tuned,fast,D,Chrysler Crossfire SRT6 Roadster,0,36,30,29,30,25.2
+tuned,fast,E,NISSAN Skyline GTR R34,3,36,1,1,3,0.0
+tuned,fast,E,Pontiac GTO,3,36,2,1,3,1.1
+tuned,fast,E,"Alfa Romeo GT, stage 3 350 hp",0,36,3,1,3,1.7
+tuned,fast,E,Audi S6,3,36,4,4,7,3.7
+tuned,fast,E,Ford Mustang GT Convertible,3,36,5,4,7,4.0
+tuned,fast,E,Ford Mustang GT Coupe,3,36,5,4,7,4.0
+tuned,fast,E,NISSAN 350Z NISMO R-Tune Power,0,36,7,4,7,4.6
+tuned,fast,E,NISSAN 350Z Roadster 2004,3,36,8,8,13,7.6
+tuned,fast,E,Jaguar XK Coupe,3,36,9,8,13,7.7
+tuned,fast,E,Audi A6 4.2 quattro,3,36,10,8,13,8.1
+tuned,fast,E,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",3,36,11,8,13,8.4
+tuned,fast,E,Jaguar XK Convertible,3,36,12,8,13,8.8
+tuned,fast,E,NISSAN 350Z NISMO R-Tune,0,36,13,8,13,8.9
+tuned,fast,E,Lexus LS 460 L,3,36,14,14,21,11.7
+tuned,fast,E,NISSAN 350Z NISMO S-Tune,0,36,15,14,21,12.2
+tuned,fast,E,Audi S4 Cabriolet,3,36,16,14,21,12.8
+tuned,fast,E,Lexus IS 350,3,36,17,14,21,13.0
+tuned,fast,E,Saleen S281 3 Valve Coupe,0,36,18,14,21,13.0
+tuned,fast,E,NISSAN 350Z Coupe,0,36,19,14,21,13.2
+tuned,fast,E,Lexus GS 450h,3,36,20,14,21,13.3
+tuned,fast,E,Saleen S281 3 Valve Convertible,0,36,21,14,21,13.3
+tuned,fast,F,"Alfa Romeo GT, stage 2 300 hp",0,36,1,1,4,0.0
+tuned,fast,F,Audi TT quattro sport,3,36,2,1,4,0.0
+tuned,fast,F,Lexus SC 430,3,36,3,1,4,0.2
+tuned,fast,F,Lexus LS 600h L,3,36,4,1,4,1.2
+tuned,fast,F,"Alfa Romeo GT, stage 1 260 hp",0,36,5,5,7,3.5
+tuned,fast,F,Volkswagen Golf R32,3,36,6,5,7,4.1
+tuned,fast,F,Audi A3 3.2 quattro DSG,3,36,7,5,8,5.1
+tuned,fast,F,Saturn Sky,3,36,8,7,9,6.4
+tuned,fast,F,Alfa Romeo GT 240 hp,0,36,9,8,10,7.7
+tuned,fast,F,Saturn Curve,0,36,10,9,10,8.6
+tuned,fast,F,Pontiac Solstice,3,36,11,11,11,13.7
+tuned,fast,F,Chevrolet SSR,3,36,12,12,12,18.8
+tuned,fast,G,Shelby Cobra Daytona Coupe,3,36,1,1,1,0.0
+tuned,fast,G,Lamborghini Miura P400SV,3,36,2,2,2,6.7
+tuned,fast,G,Ferrari 250 GTO,3,36,3,3,3,11.3
+tuned,fast,G,Ferrari 308 GTS Quattrovalvole,3,36,4,4,4,17.0
+tuned,fast,G,Ferrari Dino 246 GTS,3,36,5,5,8,20.2
+tuned,fast,G,Ferrari Dino 246 GT,3,36,6,5,8,20.7
+tuned,fast,G,Dodge Challenger RT,3,36,7,5,9,21.5
+tuned,fast,G,Aston Martin DB4 GT Zagato,3,36,8,5,10,21.7
+tuned,fast,G,Dodge Charger Super Bee,3,36,9,7,10,23.6
+tuned,fast,G,Jaguar Type E Coupe,3,36,10,8,11,24.1
+tuned,fast,G,AC 289,3,36,11,10,12,26.3
+tuned,fast,G,Chevrolet Corvette C1 1957,3,36,12,11,13,28.1
+tuned,fast,G,Shelby GT500,3,36,13,12,14,29.6
+tuned,fast,G,Chevrolet Corvette Stingray Convertible 1971,3,36,14,13,15,31.6
+tuned,fast,G,Maserati 3500 GT,3,36,15,14,15,32.3
+tuned,fast,G,Pontiac Firebird,3,36,16,16,18,36.7
+tuned,fast,G,Chevrolet Camaro Z-28,3,36,17,16,19,38.6
+tuned,fast,G,Mercedes-Benz 300 SL Gullwing,3,36,18,16,19,39.0
+tuned,fast,G,Chevrolet Corvette Stingray 69,3,36,19,17,19,39.9
+tuned,twisty,A,Saleen S7 Twin-Turbo,3,31,1,1,1,0.0
+tuned,twisty,A,Koenigsegg CCR,3,31,2,2,9,4.5
+tuned,twisty,A,Chrysler ME FOUR-TWELVE,0,31,3,2,9,4.5
+tuned,twisty,A,Pagani Zonda C12S,2,31,4,2,11,5.2
+tuned,twisty,A,Koenigsegg CC8S,3,31,5,2,12,5.4
+tuned,twisty,A,Pagani Zonda C12S Roadster,2,31,6,2,12,5.5
+tuned,twisty,A,Ferrari Enzo,3,31,7,2,12,5.9
+tuned,twisty,A,McLaren F1 LM,3,31,8,2,12,5.9
+tuned,twisty,A,McLaren F1 GTR,3,31,9,2,12,6.5
+tuned,twisty,A,McLaren F1,3,31,10,4,12,6.8
+tuned,twisty,A,McLaren F1 GT,3,31,11,4,12,6.9
+tuned,twisty,A,Cadillac Cien,0,31,12,5,13,7.4
+tuned,twisty,A,Maserati MC12,3,31,13,12,17,9.2
+tuned,twisty,A,Edonis,2,31,14,13,17,9.7
+tuned,twisty,A,Lamborghini Murciélago Coupe,3,31,15,13,18,10.5
+tuned,twisty,A,Mercedes-Benz SLR McLaren,3,31,16,13,18,11.0
+tuned,twisty,A,Mercedes-Benz CLK GTR,3,31,17,13,18,11.1
+tuned,twisty,A,Lamborghini Murciélago Roadster,3,31,18,15,18,11.9
+tuned,twisty,A,Audi A4 Touring Car,0,31,19,19,19,15.6
+tuned,twisty,All,Saleen S7 Twin-Turbo,3,31,1,1,1,0.0
+tuned,twisty,All,Koenigsegg CCR,3,31,2,2,11,4.5
+tuned,twisty,All,Chrysler ME FOUR-TWELVE,0,31,3,2,11,4.5
+tuned,twisty,All,Pagani Zonda C12S,2,31,4,2,14,5.2
+tuned,twisty,All,Koenigsegg CC8S,3,31,5,2,15,5.4
+tuned,twisty,All,Pagani Zonda C12S Roadster,2,31,6,2,15,5.5
+tuned,twisty,All,Ferrari Enzo,3,31,7,2,17,5.9
+tuned,twisty,All,McLaren F1 LM,3,31,8,2,18,5.9
+tuned,twisty,All,Dodge Viper SRT 10,3,31,9,2,19,6.3
+tuned,twisty,All,McLaren F1 GTR,3,31,10,2,20,6.5
+tuned,twisty,All,Farboud Supercharged GTS Prototype 2005,3,31,11,2,21,6.5
+tuned,twisty,All,McLaren F1,3,31,12,4,21,6.8
+tuned,twisty,All,McLaren F1 GT,3,31,13,4,21,6.9
+tuned,twisty,All,Dodge Viper SRT-10 Coupe,2,31,14,4,23,7.0
+tuned,twisty,All,Cadillac Cien,0,31,15,5,26,7.4
+tuned,twisty,All,Noble M400,3,31,16,7,29,7.9
+tuned,twisty,All,Chevrolet Corvette Z06 Coupe,2,31,17,7,29,8.0
+tuned,twisty,All,TVR T440R,3,31,18,8,29,8.0
+tuned,twisty,All,Caterham CSR 260,3,31,19,9,32,8.4
+tuned,twisty,All,TVR Sagaris,3,31,20,10,32,8.5
+tuned,twisty,All,RUF Rturbo,3,31,21,11,34,8.6
+tuned,twisty,All,Maserati MC12,3,31,22,13,34,9.2
+tuned,twisty,All,Chevrolet Corvette C6 Convertible,3,31,23,15,36,9.3
+tuned,twisty,All,Ascari KZ1,3,31,24,15,34,9.4
+tuned,twisty,All,Chevrolet Corvette C6 Coupe,3,31,25,15,37,9.5
+tuned,twisty,All,Noble M12 GTO-3R,3,31,26,15,34,9.5
+tuned,twisty,All,RUF Rt 12,3,31,27,16,43,9.6
+tuned,twisty,All,Edonis,2,31,28,16,34,9.7
+tuned,twisty,All,Ford GT,3,31,29,16,35,10.0
+tuned,twisty,All,TVR Tuscan S,3,31,30,19,37,10.2
+tuned,twisty,All,Spyker C8 Spyder T,3,31,31,19,36,10.4
+tuned,twisty,All,Lamborghini Murciélago Coupe,3,31,32,19,36,10.5
+tuned,twisty,All,Mercedes-Benz SLR McLaren,3,31,33,18,39,11.0
+tuned,twisty,All,Mercedes-Benz CLK GTR,3,31,34,17,41,11.1
+tuned,twisty,All,Lamborghini Murciélago Roadster,3,31,35,29,48,11.9
+tuned,twisty,All,Ferrari F40,0,31,36,30,51,12.2
+tuned,twisty,All,Noble M14,3,31,37,33,53,12.9
+tuned,twisty,All,Ferrari 575M Maranello,3,31,38,33,54,13.2
+tuned,twisty,All,Lotus Sport Exige 240R,3,31,39,33,56,13.2
+tuned,twisty,All,Ferrari F430,3,31,40,34,54,13.2
+tuned,twisty,All,Jaguar XJ220,3,31,41,34,54,13.2
+tuned,twisty,All,Lamborghini Gallardo Coupe,3,31,42,35,54,13.4
+tuned,twisty,All,Lamborghini Diablo GT,3,31,43,35,59,13.6
+tuned,twisty,All,Volkswagen W12 Coupe,0,31,44,35,61,13.8
+tuned,twisty,All,Ferrari 288 GTO,3,31,45,35,61,13.9
+tuned,twisty,All,Ferrari Challenge Stradale,3,31,46,35,62,14.0
+tuned,twisty,All,RUF RK Spyder,3,31,47,35,63,14.1
+tuned,twisty,All,Ferrari F430 Spider,3,31,48,35,63,14.1
+tuned,twisty,All,RUF RGT,3,31,49,36,63,14.2
+tuned,twisty,All,Spyker C8 Spyder,3,31,50,36,63,14.2
+tuned,twisty,All,Lamborghini Gallardo SE,3,31,51,36,63,14.3
+tuned,twisty,All,Spyker C8 Laviolette,3,31,52,37,65,14.7
+tuned,twisty,All,Ford Shelby Cobra Concept,0,31,53,37,66,14.9
+tuned,twisty,All,Lotus Esprit V8,3,31,54,38,68,15.3
+tuned,twisty,All,Audi A4 Touring Car,0,31,55,43,68,15.6
+tuned,twisty,All,Ferrari 612 Scaglietti,3,31,56,43,68,15.7
+tuned,twisty,All,Lamborghini Countach 25th Anniversary,3,31,57,43,68,15.7
+tuned,twisty,All,Ford Shelby GR-1 Concept,0,31,58,43,68,15.7
+tuned,twisty,All,Cadillac CTS-V,3,31,59,43,73,15.8
+tuned,twisty,All,Aston Martin V8 Vantage,3,31,60,44,68,15.9
+tuned,twisty,All,Shelby Cobra Daytona Coupe,3,31,61,44,95,16.0
+tuned,twisty,All,Lamborghini Gallardo Spyder,3,31,62,46,69,16.2
+tuned,twisty,All,Cadillac XLR-V,3,31,63,47,73,16.4
+tuned,twisty,All,Mercedes-Benz SL 65 AMG,1,31,64,52,73,16.7
+tuned,twisty,All,Mercedes-Benz CLS 55 AMG,3,31,65,52,73,16.8
+tuned,twisty,All,NISSAN Skyline GTR R34,3,31,66,53,79,17.2
+tuned,twisty,All,Ferrari 512 TR,3,31,67,54,75,17.4
+tuned,twisty,All,Ford Mustang GT-R Concept,0,31,68,55,76,17.9
+tuned,twisty,All,Aston Martin DB7 Zagato,2,31,69,61,80,18.2
+tuned,twisty,All,Maserati GranSport,3,31,70,62,83,18.5
+tuned,twisty,All,Jaguar XKR Coupe,3,31,71,63,83,18.6
+tuned,twisty,All,Saleen S281 Extreme Coupe,0,31,72,63,83,18.6
+tuned,twisty,All,Aston Martin DB9 Coupe,3,31,73,63,83,18.6
+tuned,twisty,All,Aston Martin Vanquish S,3,31,74,66,86,19.2
+tuned,twisty,All,Maserati Spyder Cambiocorsa,3,31,75,66,87,19.5
+tuned,twisty,All,Wiesmann Roadster MF3,3,31,76,68,91,19.8
+tuned,twisty,All,Audi RS4 quattro Saloon,3,31,77,69,89,20.2
+tuned,twisty,All,Lotus Elise R,3,31,78,69,89,20.2
+tuned,twisty,All,Maserati Spyder 90th Anniversary,3,31,79,69,91,20.4
+tuned,twisty,All,Lexus LS 600h L,3,31,80,69,91,20.5
+tuned,twisty,All,Volkswagen W12 Roadster,0,31,81,67,92,20.6
+tuned,twisty,All,Mercedes-Benz CLK DTM AMG,0,31,82,70,92,20.6
+tuned,twisty,All,Aston Martin DB9 Volante,3,31,83,70,93,20.8
+tuned,twisty,All,Mercedes-Benz CLK 55 AMG,3,31,84,74,99,21.3
+tuned,twisty,All,Lamborghini Miura P400SV,3,31,85,71,95,21.4
+tuned,twisty,All,Pontiac GTO,3,31,86,74,95,21.5
+tuned,twisty,All,Alfa Romeo 8c Competizione,0,31,87,75,95,21.6
+tuned,twisty,All,Chrysler Firepower Concept car,0,31,88,76,96,22.0
+tuned,twisty,All,Chrysler Crossfire SRT6 Coupe,3,31,89,77,97,22.3
+tuned,twisty,All,Ford Mustang GT Convertible,3,31,90,79,97,22.7
+tuned,twisty,All,Ford Mustang GT Coupe,3,31,90,79,97,22.7
+tuned,twisty,All,"Alfa Romeo GT, stage 3 350 hp",0,31,92,81,98,22.9
+tuned,twisty,All,Audi S6,3,31,93,83,98,23.1
+tuned,twisty,All,Lexus LS 460 L,3,31,94,83,98,23.8
+tuned,twisty,All,Chrysler 300C SRT-8,3,31,95,85,98,23.8
+tuned,twisty,All,Holden Efijy Concept,0,31,96,88,99,24.1
+tuned,twisty,All,Ferrari 250 GTO,3,31,97,89,117,24.6
+tuned,twisty,All,Cadillac Sixteen,0,31,98,88,105,25.3
+tuned,twisty,All,Saleen S281 Supercharged Speedster,0,31,99,96,108,26.6
+tuned,twisty,All,Saleen S281 Supercharged Coupe,0,31,100,97,108,26.7
+tuned,twisty,All,Saleen S281 Supercharged Convertible,0,31,101,98,108,27.1
+tuned,twisty,All,Dodge Challenger RT,3,31,102,97,110,27.1
+tuned,twisty,All,Audi A6 4.2 quattro,3,31,103,98,110,27.3
+tuned,twisty,All,NISSAN 350Z NISMO R-Tune Power,0,31,104,98,110,27.4
+tuned,twisty,All,Lexus GS 450h,3,31,105,98,113,27.4
+tuned,twisty,All,"Alfa Romeo GT, stage 2 300 hp",0,31,106,99,116,28.7
+tuned,twisty,All,Aston Martin DB4 GT Zagato,3,31,107,99,135,29.0
+tuned,twisty,All,Ferrari 308 GTS Quattrovalvole,3,31,108,99,118,29.1
+tuned,twisty,All,Chevrolet Corvette Stingray Convertible 1971,3,31,109,102,121,29.7
+tuned,twisty,All,Lexus SC 430,3,31,110,102,122,29.7
+tuned,twisty,All,Mercedes-Benz SLK 55 AMG Performance Package,0,31,111,103,124,30.0
+tuned,twisty,All,Audi TT quattro sport,2,31,112,106,125,30.2
+tuned,twisty,All,NISSAN 350Z Roadster 2004,3,31,113,106,126,30.6
+tuned,twisty,All,Jaguar XK Coupe,3,31,114,106,126,30.6
+tuned,twisty,All,Mercedes-Benz SLK 55 AMG,0,31,115,106,127,31.0
+tuned,twisty,All,AC 289,3,31,116,106,134,31.2
+tuned,twisty,All,"Alfa Romeo GT, stage 1 260 hp",0,31,117,107,128,31.6
+tuned,twisty,All,NISSAN 350Z NISMO S-Tune,0,31,118,108,128,31.6
+tuned,twisty,All,NISSAN 350Z NISMO R-Tune,0,31,119,109,129,31.7
+tuned,twisty,All,Ferrari Dino 246 GTS,3,31,120,109,129,32.0
+tuned,twisty,All,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",3,31,121,109,129,32.0
+tuned,twisty,All,Ferrari Dino 246 GT,3,31,122,110,129,32.3
+tuned,twisty,All,Chrysler Crossfire SRT6 Roadster,0,31,123,111,130,32.3
+tuned,twisty,All,Dodge Charger Super Bee,3,31,124,111,130,32.4
+tuned,twisty,All,Jaguar XK Convertible,3,31,125,112,133,32.6
+tuned,twisty,All,Shelby GT500,3,31,126,113,139,33.2
+tuned,twisty,All,Lexus IS 350,3,31,127,115,136,33.3
+tuned,twisty,All,NISSAN 350Z Coupe,0,31,128,117,137,34.2
+tuned,twisty,All,Audi A3 3.2 quattro DSG,3,31,129,119,139,34.3
+tuned,twisty,All,Saleen S281 3 Valve Coupe,0,31,130,123,140,34.9
+tuned,twisty,All,Saturn Sky,3,31,131,125,140,35.0
+tuned,twisty,All,Volkswagen Golf R32,3,31,132,125,140,35.1
+tuned,twisty,All,Alfa Romeo GT 240 hp,0,31,133,125,140,35.1
+tuned,twisty,All,Jaguar Type E Coupe,3,31,134,126,142,35.5
+tuned,twisty,All,Audi S4 Cabriolet,3,31,135,126,140,35.5
+tuned,twisty,All,Saleen S281 3 Valve Convertible,0,31,136,126,140,35.5
+tuned,twisty,All,Chevrolet Corvette C1 1957,3,31,137,128,141,36.8
+tuned,twisty,All,Chevrolet Corvette Stingray 69,3,31,138,129,143,36.9
+tuned,twisty,All,Pontiac Firebird,3,31,139,129,141,37.0
+tuned,twisty,All,Saturn Curve,0,31,140,130,141,37.2
+tuned,twisty,All,Pontiac Solstice,3,31,141,137,143,38.7
+tuned,twisty,All,Chevrolet Camaro Z-28,3,31,142,140,144,40.5
+tuned,twisty,All,Chevrolet SSR,3,31,143,141,144,41.1
+tuned,twisty,All,Maserati 3500 GT,3,31,144,142,145,42.5
+tuned,twisty,All,Mercedes-Benz 300 SL Gullwing,3,31,145,144,145,44.6
+tuned,twisty,B,Dodge Viper SRT 10,3,31,1,1,6,0.0
+tuned,twisty,B,Farboud Supercharged GTS Prototype 2005,3,31,2,1,7,0.2
+tuned,twisty,B,Dodge Viper SRT-10 Coupe,2,31,3,1,7,0.6
+tuned,twisty,B,Noble M400,3,31,4,1,11,1.5
+tuned,twisty,B,Chevrolet Corvette Z06 Coupe,2,31,5,1,11,1.6
+tuned,twisty,B,Caterham CSR 260,3,31,6,1,12,2.0
+tuned,twisty,B,RUF Rturbo,3,31,7,2,12,2.2
+tuned,twisty,B,Ascari KZ1,3,31,8,4,12,2.9
+tuned,twisty,B,Noble M12 GTO-3R,3,31,9,4,12,3.0
+tuned,twisty,B,RUF Rt 12,3,31,10,4,20,3.1
+tuned,twisty,B,Ford GT,3,31,11,4,12,3.4
+tuned,twisty,B,Spyker C8 Spyder T,3,31,12,6,13,3.8
+tuned,twisty,B,Ferrari F40,0,31,13,11,22,5.5
+tuned,twisty,B,Noble M14,3,31,14,13,23,6.2
+tuned,twisty,B,Ferrari F430,3,31,15,13,23,6.5
+tuned,twisty,B,Jaguar XJ220,3,31,16,13,23,6.5
+tuned,twisty,B,Lamborghini Gallardo Coupe,3,31,17,13,23,6.6
+tuned,twisty,B,Lamborghini Diablo GT,3,31,18,13,24,6.8
+tuned,twisty,B,Volkswagen W12 Coupe,0,31,19,13,24,7.0
+tuned,twisty,B,Ferrari Challenge Stradale,3,31,20,13,24,7.2
+tuned,twisty,B,Ferrari F430 Spider,3,31,21,13,24,7.3
+tuned,twisty,B,Lamborghini Gallardo SE,3,31,22,13,24,7.5
+tuned,twisty,B,Ford Shelby Cobra Concept,0,31,23,14,24,8.1
+tuned,twisty,B,Ford Shelby GR-1 Concept,0,31,24,18,24,8.8
+tuned,twisty,B,Mercedes-Benz CLK DTM AMG,0,31,25,25,25,13.5
+tuned,twisty,C,TVR T440R,3,31,1,1,4,0.0
+tuned,twisty,C,TVR Sagaris,3,31,2,1,5,0.4
+tuned,twisty,C,Chevrolet Corvette C6 Convertible,3,31,3,1,5,1.2
+tuned,twisty,C,Chevrolet Corvette C6 Coupe,3,31,4,1,6,1.3
+tuned,twisty,C,TVR Tuscan S,3,31,5,2,5,2.0
+tuned,twisty,C,Ferrari 575M Maranello,3,31,6,4,10,4.7
+tuned,twisty,C,Lotus Sport Exige 240R,3,31,7,6,11,4.8
+tuned,twisty,C,Ferrari 288 GTO,3,31,8,6,11,5.4
+tuned,twisty,C,Spyker C8 Spyder,3,31,9,6,12,5.8
+tuned,twisty,C,Spyker C8 Laviolette,3,31,10,6,13,6.2
+tuned,twisty,C,Ferrari 612 Scaglietti,3,31,11,8,14,7.1
+tuned,twisty,C,Lamborghini Gallardo Spyder,3,31,12,9,14,7.6
+tuned,twisty,C,Mercedes-Benz SL 65 AMG,1,31,13,10,15,8.0
+tuned,twisty,C,Ferrari 512 TR,3,31,14,11,16,8.7
+tuned,twisty,C,Saleen S281 Extreme Coupe,0,31,15,13,18,9.8
+tuned,twisty,C,Aston Martin Vanquish S,3,31,16,13,17,10.3
+tuned,twisty,C,Volkswagen W12 Roadster,0,31,17,15,19,11.6
+tuned,twisty,C,Alfa Romeo 8c Competizione,0,31,18,17,19,12.6
+tuned,twisty,C,Chrysler Firepower Concept car,0,31,19,17,19,13.0
+tuned,twisty,D,RUF RK Spyder,3,31,1,1,7,0.0
+tuned,twisty,D,RUF RGT,3,31,2,1,7,0.1
+tuned,twisty,D,Lotus Esprit V8,3,31,3,1,10,1.1
+tuned,twisty,D,Lamborghini Countach 25th Anniversary,3,31,4,1,9,1.4
+tuned,twisty,D,Cadillac CTS-V,3,31,5,1,13,1.5
+tuned,twisty,D,Aston Martin V8 Vantage,3,31,6,1,9,1.6
+tuned,twisty,D,Cadillac XLR-V,3,31,7,1,13,2.0
+tuned,twisty,D,Mercedes-Benz CLS 55 AMG,3,31,8,3,13,2.4
+tuned,twisty,D,Ford Mustang GT-R Concept,0,31,9,4,15,3.3
+tuned,twisty,D,Aston Martin DB7 Zagato,2,31,10,6,18,3.6
+tuned,twisty,D,Maserati GranSport,3,31,11,6,19,3.9
+tuned,twisty,D,Jaguar XKR Coupe,3,31,12,7,19,3.9
+tuned,twisty,D,Aston Martin DB9 Coupe,3,31,13,7,19,4.0
+tuned,twisty,D,Maserati Spyder Cambiocorsa,3,31,14,9,20,4.8
+tuned,twisty,D,Wiesmann Roadster MF3,3,31,15,9,22,5.1
+tuned,twisty,D,Audi RS4 quattro Saloon,3,31,16,10,21,5.4
+tuned,twisty,D,Lotus Elise R,3,31,17,10,21,5.4
+tuned,twisty,D,Maserati Spyder 90th Anniversary,3,31,18,10,21,5.5
+tuned,twisty,D,Aston Martin DB9 Volante,3,31,19,11,21,5.9
+tuned,twisty,D,Mercedes-Benz CLK 55 AMG,3,31,20,14,25,6.3
+tuned,twisty,D,Chrysler Crossfire SRT6 Coupe,3,31,21,16,23,7.2
+tuned,twisty,D,Chrysler 300C SRT-8,3,31,22,19,24,8.5
+tuned,twisty,D,Holden Efijy Concept,0,31,23,21,25,8.8
+tuned,twisty,D,Cadillac Sixteen,0,31,24,20,27,9.8
+tuned,twisty,D,Saleen S281 Supercharged Speedster,0,31,25,23,27,10.9
+tuned,twisty,D,Saleen S281 Supercharged Coupe,0,31,26,24,27,11.0
+tuned,twisty,D,Saleen S281 Supercharged Convertible,0,31,27,24,27,11.4
+tuned,twisty,D,Mercedes-Benz SLK 55 AMG Performance Package,0,31,28,28,30,14.0
+tuned,twisty,D,Mercedes-Benz SLK 55 AMG,0,31,29,28,30,14.8
+tuned,twisty,D,Chrysler Crossfire SRT6 Roadster,0,31,30,28,30,16.0
+tuned,twisty,E,NISSAN Skyline GTR R34,3,31,1,1,1,0.0
+tuned,twisty,E,Pontiac GTO,3,31,2,2,7,3.7
+tuned,twisty,E,Ford Mustang GT Convertible,3,31,3,2,7,4.7
+tuned,twisty,E,Ford Mustang GT Coupe,3,31,3,2,7,4.7
+tuned,twisty,E,"Alfa Romeo GT, stage 3 350 hp",0,31,5,2,7,4.8
+tuned,twisty,E,Audi S6,3,31,6,2,7,5.1
+tuned,twisty,E,Lexus LS 460 L,3,31,7,2,7,5.6
+tuned,twisty,E,Audi A6 4.2 quattro,3,31,8,8,10,8.6
+tuned,twisty,E,NISSAN 350Z NISMO R-Tune Power,0,31,9,8,10,8.7
+tuned,twisty,E,Lexus GS 450h,3,31,10,8,11,8.7
+tuned,twisty,E,NISSAN 350Z Roadster 2004,3,31,11,11,16,11.4
+tuned,twisty,E,Jaguar XK Coupe,3,31,12,10,16,11.5
+tuned,twisty,E,NISSAN 350Z NISMO S-Tune,0,31,13,11,18,12.3
+tuned,twisty,E,NISSAN 350Z NISMO R-Tune,0,31,14,11,18,12.4
+tuned,twisty,E,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",3,31,15,11,18,12.6
+tuned,twisty,E,Jaguar XK Convertible,3,31,16,11,19,13.2
+tuned,twisty,E,Lexus IS 350,3,31,17,13,21,13.7
+tuned,twisty,E,NISSAN 350Z Coupe,0,31,18,13,21,14.5
+tuned,twisty,E,Saleen S281 3 Valve Coupe,0,31,19,16,21,15.1
+tuned,twisty,E,Audi S4 Cabriolet,3,31,20,17,21,15.6
+tuned,twisty,E,Saleen S281 3 Valve Convertible,0,31,21,17,21,15.6
+tuned,twisty,F,Lexus LS 600h L,3,31,1,1,1,0.0
+tuned,twisty,F,"Alfa Romeo GT, stage 2 300 hp",0,31,2,2,4,6.9
+tuned,twisty,F,Lexus SC 430,3,31,3,2,5,7.7
+tuned,twisty,F,Audi TT quattro sport,2,31,4,2,5,8.1
+tuned,twisty,F,"Alfa Romeo GT, stage 1 260 hp",0,31,5,3,5,9.3
+tuned,twisty,F,Audi A3 3.2 quattro DSG,3,31,6,6,9,11.5
+tuned,twisty,F,Saturn Sky,3,31,7,6,10,12.1
+tuned,twisty,F,Volkswagen Golf R32,3,31,8,6,10,12.1
+tuned,twisty,F,Alfa Romeo GT 240 hp,0,31,9,6,10,12.1
+tuned,twisty,F,Saturn Curve,0,31,10,7,11,13.9
+tuned,twisty,F,Pontiac Solstice,3,31,11,10,12,15.2
+tuned,twisty,F,Chevrolet SSR,3,31,12,11,12,17.1
+tuned,twisty,G,Shelby Cobra Daytona Coupe,3,31,1,1,2,0.0
+tuned,twisty,G,Lamborghini Miura P400SV,3,31,2,1,2,4.7
+tuned,twisty,G,Ferrari 250 GTO,3,31,3,3,6,7.4
+tuned,twisty,G,Dodge Challenger RT,3,31,4,3,7,9.7
+tuned,twisty,G,Aston Martin DB4 GT Zagato,3,31,5,4,12,11.3
+tuned,twisty,G,Ferrari 308 GTS Quattrovalvole,3,31,6,4,8,11.3
+tuned,twisty,G,Chevrolet Corvette Stingray Convertible 1971,3,31,7,4,9,11.8
+tuned,twisty,G,AC 289,3,31,8,5,12,13.1
+tuned,twisty,G,Ferrari Dino 246 GTS,3,31,9,7,12,13.8
+tuned,twisty,G,Ferrari Dino 246 GT,3,31,10,8,12,14.1
+tuned,twisty,G,Dodge Charger Super Bee,3,31,11,8,12,14.2
+tuned,twisty,G,Shelby GT500,3,31,12,8,14,14.9
+tuned,twisty,G,Jaguar Type E Coupe,3,31,13,12,16,16.8
+tuned,twisty,G,Chevrolet Corvette C1 1957,3,31,14,10,16,18.0
+tuned,twisty,G,Chevrolet Corvette Stingray 69,3,31,15,13,17,18.1
+tuned,twisty,G,Pontiac Firebird,3,31,16,13,16,18.1
+tuned,twisty,G,Chevrolet Camaro Z-28,3,31,17,15,18,21.2
+tuned,twisty,G,Maserati 3500 GT,3,31,18,17,19,22.9
+tuned,twisty,G,Mercedes-Benz 300 SL Gullwing,3,31,19,18,19,24.7
+stock,all,A,Chrysler ME FOUR-TWELVE,0,84,1,1,2,0.0
+stock,all,A,Saleen S7 Twin-Turbo,0,84,2,1,4,1.1
+stock,all,A,Cadillac Cien,0,84,3,2,4,2.1
+stock,all,A,Koenigsegg CC8S,0,84,4,2,4,2.3
+stock,all,A,Koenigsegg CCR,0,84,5,5,7,4.4
+stock,all,A,McLaren F1,0,84,6,5,10,5.9
+stock,all,A,McLaren F1 GT,0,84,7,5,10,5.9
+stock,all,A,Pagani Zonda C12S,0,84,8,6,13,7.2
+stock,all,A,Pagani Zonda C12S Roadster,0,84,9,6,13,7.7
+stock,all,A,McLaren F1 LM,0,84,10,6,13,7.9
+stock,all,A,McLaren F1 GTR,0,84,11,8,13,8.2
+stock,all,A,Edonis,0,84,12,8,13,8.9
+stock,all,A,Ferrari Enzo,0,84,13,8,13,9.1
+stock,all,A,Maserati MC12,0,84,14,14,15,11.8
+stock,all,A,Audi A4 Touring Car,0,84,15,14,18,12.9
+stock,all,A,Lamborghini Murciélago Coupe,0,84,16,15,19,14.2
+stock,all,A,Mercedes-Benz CLK GTR,0,84,17,15,19,14.3
+stock,all,A,Mercedes-Benz SLR McLaren,0,84,18,15,19,14.4
+stock,all,A,Lamborghini Murciélago Roadster,0,84,19,16,19,15.7
+stock,all,All,Chrysler ME FOUR-TWELVE,0,84,1,1,2,0.0
+stock,all,All,Saleen S7 Twin-Turbo,0,84,2,1,4,1.1
+stock,all,All,Cadillac Cien,0,84,3,2,4,2.1
+stock,all,All,Koenigsegg CC8S,0,84,4,2,4,2.3
+stock,all,All,Koenigsegg CCR,0,84,5,5,7,4.4
+stock,all,All,McLaren F1,0,84,6,5,10,5.9
+stock,all,All,McLaren F1 GT,0,84,7,5,10,5.9
+stock,all,All,Pagani Zonda C12S,0,84,8,6,13,7.2
+stock,all,All,Pagani Zonda C12S Roadster,0,84,9,6,13,7.7
+stock,all,All,McLaren F1 LM,0,84,10,6,14,7.9
+stock,all,All,McLaren F1 GTR,0,84,11,8,14,8.2
+stock,all,All,Edonis,0,84,12,8,17,8.9
+stock,all,All,Ferrari Enzo,0,84,13,8,19,9.1
+stock,all,All,TVR T440R,0,84,14,10,21,10.1
+stock,all,All,Farboud Supercharged GTS Prototype 2005,0,84,15,12,22,10.6
+stock,all,All,Dodge Viper SRT-10 Coupe,0,84,16,12,25,10.9
+stock,all,All,Volkswagen W12 Coupe,0,84,17,12,25,10.9
+stock,all,All,Ferrari F40,0,84,18,13,28,11.2
+stock,all,All,Chevrolet Corvette Z06 Coupe,0,84,19,13,28,11.2
+stock,all,All,Maserati MC12,0,84,20,14,29,11.8
+stock,all,All,RUF Rturbo,0,84,21,14,29,11.9
+stock,all,All,Ford Shelby GR-1 Concept,0,84,22,15,34,12.7
+stock,all,All,Dodge Viper SRT 10,0,84,23,16,35,12.9
+stock,all,All,Audi A4 Touring Car,0,84,24,16,35,12.9
+stock,all,All,Ford Shelby Cobra Concept,0,84,25,16,35,13.1
+stock,all,All,RUF Rt 12,0,84,26,18,35,13.1
+stock,all,All,TVR Sagaris,0,84,27,18,35,13.2
+stock,all,All,Ascari KZ1,0,84,28,18,35,13.3
+stock,all,All,Spyker C8 Spyder T,0,84,29,20,36,13.8
+stock,all,All,Noble M400,0,84,30,22,37,14.1
+stock,all,All,Lamborghini Murciélago Coupe,0,84,31,22,37,14.2
+stock,all,All,Mercedes-Benz CLK GTR,0,84,32,21,38,14.3
+stock,all,All,Mercedes-Benz SLR McLaren,0,84,33,22,38,14.4
+stock,all,All,Ford GT,0,84,34,22,38,14.6
+stock,all,All,TVR Tuscan S,0,84,35,23,40,15.1
+stock,all,All,Lamborghini Murciélago Roadster,0,84,36,29,44,15.7
+stock,all,All,Jaguar XJ220,0,84,37,30,47,16.3
+stock,all,All,Lamborghini Diablo GT,0,84,38,32,47,16.6
+stock,all,All,Chevrolet Corvette C6 Coupe,0,84,39,35,51,17.2
+stock,all,All,Lamborghini Gallardo SE,0,84,40,35,53,17.3
+stock,all,All,Ford Mustang GT-R Concept,0,84,41,36,53,17.4
+stock,all,All,Noble M12 GTO-3R,0,84,42,36,54,17.7
+stock,all,All,Chevrolet Corvette C6 Convertible,0,84,43,36,54,17.7
+stock,all,All,Ferrari F430,0,84,44,36,54,18.0
+stock,all,All,Noble M14,0,84,45,37,55,18.1
+stock,all,All,Lamborghini Gallardo Coupe,0,84,46,37,56,18.3
+stock,all,All,Mercedes-Benz CLK DTM AMG,0,84,47,37,56,18.4
+stock,all,All,Lamborghini Gallardo Spyder,0,84,48,39,60,18.9
+stock,all,All,Ferrari 288 GTO,0,84,49,39,61,19.2
+stock,all,All,Spyker C8 Spyder,0,84,50,39,61,19.3
+stock,all,All,Ferrari 575M Maranello,0,84,51,39,61,19.4
+stock,all,All,Spyker C8 Laviolette,0,84,52,40,63,19.6
+stock,all,All,Ferrari F430 Spider,0,84,53,40,63,19.6
+stock,all,All,Ferrari 612 Scaglietti,0,84,54,42,65,19.9
+stock,all,All,Ferrari Challenge Stradale,0,84,55,45,66,20.3
+stock,all,All,RUF RGT,0,84,56,46,67,20.5
+stock,all,All,Alfa Romeo 8c Competizione,0,84,57,48,68,20.9
+stock,all,All,Shelby Cobra Daytona Coupe,0,84,58,48,75,20.9
+stock,all,All,RUF RK Spyder,0,84,59,48,69,20.9
+stock,all,All,Caterham CSR 260,0,84,60,48,69,21.1
+stock,all,All,Volkswagen W12 Roadster,0,84,61,49,69,21.3
+stock,all,All,Lamborghini Countach 25th Anniversary,0,84,62,52,70,21.9
+stock,all,All,Aston Martin Vanquish S,0,84,63,52,70,22.0
+stock,all,All,Cadillac Sixteen,0,84,64,52,71,22.1
+stock,all,All,Mercedes-Benz SL 65 AMG,0,84,65,54,71,22.1
+stock,all,All,Ferrari 512 TR,0,84,66,55,72,22.7
+stock,all,All,Aston Martin DB7 Zagato,0,84,67,56,72,22.8
+stock,all,All,Chrysler Firepower Concept car,0,84,68,57,72,23.1
+stock,all,All,Holden Efijy Concept,0,84,69,58,72,23.3
+stock,all,All,Aston Martin DB9 Coupe,0,84,70,62,74,24.1
+stock,all,All,Aston Martin V8 Vantage,0,84,71,64,74,24.5
+stock,all,All,Lotus Sport Exige 240R,0,84,72,66,76,25.1
+stock,all,All,Lotus Esprit V8,0,84,73,70,77,26.2
+stock,all,All,Aston Martin DB9 Volante,0,84,74,70,77,26.5
+stock,all,All,Audi RS4 quattro Saloon,0,84,75,72,78,27.2
+stock,all,All,Cadillac XLR-V,0,84,76,72,78,27.3
+stock,all,All,Maserati GranSport,0,84,77,73,82,28.3
+stock,all,All,Wiesmann Roadster MF3,0,84,78,75,86,29.6
+stock,all,All,NISSAN Skyline GTR R34,0,84,79,77,86,29.8
+stock,all,All,Cadillac CTS-V,0,84,80,77,86,30.1
+stock,all,All,Maserati Spyder Cambiocorsa,0,84,81,77,86,30.2
+stock,all,All,Mercedes-Benz CLS 55 AMG,0,84,82,77,86,30.3
+stock,all,All,Maserati Spyder 90th Anniversary,0,84,83,78,87,30.9
+stock,all,All,Lamborghini Miura P400SV,0,84,84,78,87,30.9
+stock,all,All,Ferrari 250 GTO,0,84,85,78,96,31.9
+stock,all,All,Jaguar XKR Coupe,0,84,86,78,93,32.1
+stock,all,All,Chrysler Crossfire SRT6 Coupe,0,84,87,83,96,33.3
+stock,all,All,Mercedes-Benz SLK 55 AMG,0,84,88,85,98,33.7
+stock,all,All,Chrysler 300C SRT-8,0,84,89,85,99,33.9
+stock,all,All,NISSAN 350Z NISMO S-Tune,0,84,90,85,99,34.1
+stock,all,All,Pontiac GTO,0,84,91,85,99,34.4
+stock,all,All,Ford Mustang GT Convertible,0,84,92,85,99,34.5
+stock,all,All,Ford Mustang GT Coupe,0,84,92,85,99,34.5
+stock,all,All,Chrysler Crossfire SRT6 Roadster,0,84,94,87,100,34.8
+stock,all,All,Mercedes-Benz CLK 55 AMG,0,84,95,87,102,35.8
+stock,all,All,NISSAN 350Z Coupe,0,84,96,87,101,36.0
+stock,all,All,Lotus Elise R,0,84,97,88,101,36.0
+stock,all,All,Audi S6,0,84,98,88,103,36.3
+stock,all,All,Audi A6 4.2 quattro,0,84,99,89,103,36.5
+stock,all,All,Audi TT quattro sport,0,84,100,94,106,37.5
+stock,all,All,Alfa Romeo GT 240 hp,0,84,101,95,107,37.7
+stock,all,All,Lexus LS 600h L,0,84,102,98,110,38.8
+stock,all,All,NISSAN 350Z Roadster 2004,0,84,103,98,110,38.8
+stock,all,All,Dodge Challenger RT,0,84,104,100,111,39.5
+stock,all,All,Saturn Curve,0,84,105,100,111,39.5
+stock,all,All,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",0,84,106,100,111,39.7
+stock,all,All,Aston Martin DB4 GT Zagato,0,84,107,101,115,40.5
+stock,all,All,Lexus SC 430,0,84,108,102,115,40.7
+stock,all,All,Lexus LS 460 L,0,84,109,102,115,41.2
+stock,all,All,Jaguar XK Coupe,0,84,110,102,115,41.4
+stock,all,All,Audi S4 Cabriolet,0,84,111,104,116,41.8
+stock,all,All,Ferrari 308 GTS Quattrovalvole,0,84,112,107,117,42.5
+stock,all,All,Jaguar XK Convertible,0,84,113,108,119,43.3
+stock,all,All,Audi A3 3.2 quattro DSG,0,84,114,108,119,43.4
+stock,all,All,Dodge Charger Super Bee,0,84,115,108,119,43.4
+stock,all,All,AC 289,0,84,116,111,122,44.5
+stock,all,All,Lexus GS 450h,0,84,117,112,122,44.8
+stock,all,All,Jaguar Type E Coupe,0,84,118,113,123,46.1
+stock,all,All,Volkswagen Golf R32,0,84,119,113,124,46.2
+stock,all,All,Ferrari Dino 246 GTS,0,84,120,116,125,46.4
+stock,all,All,Ferrari Dino 246 GT,0,84,121,116,125,46.8
+stock,all,All,Lexus IS 350,0,84,122,116,125,47.0
+stock,all,All,Saturn Sky,0,84,123,118,126,48.5
+stock,all,All,Chevrolet Corvette Stingray Convertible 1971,0,84,124,119,126,49.1
+stock,all,All,Shelby GT500,0,84,125,120,126,49.3
+stock,all,All,Chevrolet Corvette Stingray 69,0,84,126,123,128,51.3
+stock,all,All,Chevrolet Corvette C1 1957,0,84,127,126,130,53.3
+stock,all,All,Maserati 3500 GT,0,84,128,126,130,53.7
+stock,all,All,Pontiac Firebird,0,84,129,127,132,54.9
+stock,all,All,Pontiac Solstice,0,84,130,127,133,56.1
+stock,all,All,Chevrolet Camaro Z-28,0,84,131,129,133,57.6
+stock,all,All,Chevrolet SSR,0,84,132,129,133,57.8
+stock,all,All,Mercedes-Benz 300 SL Gullwing,0,84,133,130,133,58.2
+stock,all,B,Farboud Supercharged GTS Prototype 2005,0,84,1,1,7,0.0
+stock,all,B,Dodge Viper SRT-10 Coupe,0,84,2,1,9,0.3
+stock,all,B,Volkswagen W12 Coupe,0,84,3,1,9,0.3
+stock,all,B,Ferrari F40,0,84,4,1,11,0.5
+stock,all,B,Chevrolet Corvette Z06 Coupe,0,84,5,1,11,0.6
+stock,all,B,RUF Rturbo,0,84,6,1,12,1.2
+stock,all,B,Ford Shelby GR-1 Concept,0,84,7,1,14,1.9
+stock,all,B,Dodge Viper SRT 10,0,84,8,2,14,2.1
+stock,all,B,Ford Shelby Cobra Concept,0,84,9,2,14,2.2
+stock,all,B,RUF Rt 12,0,84,10,4,14,2.3
+stock,all,B,Ascari KZ1,0,84,11,4,14,2.5
+stock,all,B,Spyker C8 Spyder T,0,84,12,6,14,2.9
+stock,all,B,Noble M400,0,84,13,7,15,3.2
+stock,all,B,Ford GT,0,84,14,7,16,3.6
+stock,all,B,Jaguar XJ220,0,84,15,13,22,5.1
+stock,all,B,Lamborghini Diablo GT,0,84,16,14,22,5.4
+stock,all,B,Lamborghini Gallardo SE,0,84,17,15,23,6.1
+stock,all,B,Noble M12 GTO-3R,0,84,18,15,23,6.4
+stock,all,B,Ferrari F430,0,84,19,15,23,6.7
+stock,all,B,Noble M14,0,84,20,15,24,6.8
+stock,all,B,Lamborghini Gallardo Coupe,0,84,21,15,24,6.9
+stock,all,B,Mercedes-Benz CLK DTM AMG,0,84,22,15,24,7.1
+stock,all,B,Ferrari F430 Spider,0,84,23,17,25,8.2
+stock,all,B,Ferrari Challenge Stradale,0,84,24,20,25,8.8
+stock,all,B,Caterham CSR 260,0,84,25,23,25,9.5
+stock,all,C,TVR T440R,0,84,1,1,1,0.0
+stock,all,C,TVR Sagaris,0,84,2,2,3,2.9
+stock,all,C,TVR Tuscan S,0,84,3,2,4,4.5
+stock,all,C,Chevrolet Corvette C6 Coupe,0,84,4,3,9,6.5
+stock,all,C,Chevrolet Corvette C6 Convertible,0,84,5,4,11,6.9
+stock,all,C,Lamborghini Gallardo Spyder,0,84,6,4,12,8.0
+stock,all,C,Ferrari 288 GTO,0,84,7,4,13,8.3
+stock,all,C,Spyker C8 Spyder,0,84,8,4,13,8.4
+stock,all,C,Ferrari 575M Maranello,0,84,9,4,13,8.4
+stock,all,C,Spyker C8 Laviolette,0,84,10,5,14,8.6
+stock,all,C,Ferrari 612 Scaglietti,0,84,11,5,15,8.9
+stock,all,C,Alfa Romeo 8c Competizione,0,84,12,6,17,9.8
+stock,all,C,Volkswagen W12 Roadster,0,84,13,7,17,10.2
+stock,all,C,Aston Martin Vanquish S,0,84,14,10,17,10.8
+stock,all,C,Mercedes-Benz SL 65 AMG,0,84,15,11,17,10.9
+stock,all,C,Ferrari 512 TR,0,84,16,12,18,11.5
+stock,all,C,Chrysler Firepower Concept car,0,84,17,12,18,11.8
+stock,all,C,Lotus Sport Exige 240R,0,84,18,16,18,13.6
+stock,all,D,Ford Mustang GT-R Concept,0,84,1,1,1,0.0
+stock,all,D,RUF RGT,0,84,2,2,6,2.7
+stock,all,D,RUF RK Spyder,0,84,3,2,7,3.0
+stock,all,D,Lamborghini Countach 25th Anniversary,0,84,4,2,8,3.8
+stock,all,D,Cadillac Sixteen,0,84,5,2,9,4.0
+stock,all,D,Aston Martin DB7 Zagato,0,84,6,2,9,4.6
+stock,all,D,Holden Efijy Concept,0,84,7,3,9,5.0
+stock,all,D,Aston Martin DB9 Coupe,0,84,8,4,11,5.7
+stock,all,D,Aston Martin V8 Vantage,0,84,9,5,11,6.0
+stock,all,D,Lotus Esprit V8,0,84,10,8,14,7.5
+stock,all,D,Aston Martin DB9 Volante,0,84,11,8,14,7.7
+stock,all,D,Audi RS4 quattro Saloon,0,84,12,10,15,8.4
+stock,all,D,Cadillac XLR-V,0,84,13,10,15,8.4
+stock,all,D,Maserati GranSport,0,84,14,10,18,9.3
+stock,all,D,Wiesmann Roadster MF3,0,84,15,12,20,10.4
+stock,all,D,Cadillac CTS-V,0,84,16,14,20,10.8
+stock,all,D,Maserati Spyder Cambiocorsa,0,84,17,14,20,10.9
+stock,all,D,Mercedes-Benz CLS 55 AMG,0,84,18,14,20,11.0
+stock,all,D,Maserati Spyder 90th Anniversary,0,84,19,15,21,11.5
+stock,all,D,Jaguar XKR Coupe,0,84,20,15,23,12.5
+stock,all,D,Chrysler Crossfire SRT6 Coupe,0,84,21,19,25,13.6
+stock,all,D,Mercedes-Benz SLK 55 AMG,0,84,22,20,26,13.8
+stock,all,D,Chrysler 300C SRT-8,0,84,23,20,26,14.0
+stock,all,D,Chrysler Crossfire SRT6 Roadster,0,84,24,21,26,14.8
+stock,all,D,Mercedes-Benz CLK 55 AMG,0,84,25,21,26,15.7
+stock,all,D,Lotus Elise R,0,84,26,22,26,15.9
+stock,all,E,NISSAN Skyline GTR R34,0,84,1,1,1,0.0
+stock,all,E,NISSAN 350Z NISMO S-Tune,0,84,2,2,8,3.3
+stock,all,E,Pontiac GTO,0,84,3,2,8,3.5
+stock,all,E,Ford Mustang GT Convertible,0,84,4,2,8,3.6
+stock,all,E,Ford Mustang GT Coupe,0,84,4,2,8,3.6
+stock,all,E,NISSAN 350Z Coupe,0,84,6,2,8,4.7
+stock,all,E,Audi S6,0,84,7,2,9,4.9
+stock,all,E,Audi A6 4.2 quattro,0,84,8,2,9,5.1
+stock,all,E,NISSAN 350Z Roadster 2004,0,84,9,7,12,6.9
+stock,all,E,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",0,84,10,9,13,7.6
+stock,all,E,Lexus LS 460 L,0,84,11,9,14,8.8
+stock,all,E,Jaguar XK Coupe,0,84,12,9,14,8.9
+stock,all,E,Audi S4 Cabriolet,0,84,13,10,14,9.2
+stock,all,E,Jaguar XK Convertible,0,84,14,11,15,10.4
+stock,all,E,Lexus GS 450h,0,84,15,14,16,11.5
+stock,all,E,Lexus IS 350,0,84,16,15,16,13.2
+stock,all,F,Audi TT quattro sport,0,84,1,1,4,0.0
+stock,all,F,Alfa Romeo GT 240 hp,0,84,2,1,4,0.2
+stock,all,F,Lexus LS 600h L,0,84,3,1,5,1.0
+stock,all,F,Saturn Curve,0,84,4,1,5,1.5
+stock,all,F,Lexus SC 430,0,84,5,3,6,2.3
+stock,all,F,Audi A3 3.2 quattro DSG,0,84,6,5,7,4.3
+stock,all,F,Volkswagen Golf R32,0,84,7,6,8,6.4
+stock,all,F,Saturn Sky,0,84,8,7,8,8.0
+stock,all,F,Pontiac Solstice,0,84,9,9,10,13.5
+stock,all,F,Chevrolet SSR,0,84,10,9,10,14.8
+stock,all,G,Shelby Cobra Daytona Coupe,0,84,1,1,1,0.0
+stock,all,G,Lamborghini Miura P400SV,0,84,2,2,3,8.3
+stock,all,G,Ferrari 250 GTO,0,84,3,2,3,9.1
+stock,all,G,Dodge Challenger RT,0,84,4,4,5,15.4
+stock,all,G,Aston Martin DB4 GT Zagato,0,84,5,4,7,16.2
+stock,all,G,Ferrari 308 GTS Quattrovalvole,0,84,6,5,8,17.9
+stock,all,G,Dodge Charger Super Bee,0,84,7,6,9,18.7
+stock,all,G,AC 289,0,84,8,6,11,19.5
+stock,all,G,Jaguar Type E Coupe,0,84,9,7,11,20.9
+stock,all,G,Ferrari Dino 246 GTS,0,84,10,8,13,21.1
+stock,all,G,Ferrari Dino 246 GT,0,84,11,8,13,21.5
+stock,all,G,Chevrolet Corvette Stingray Convertible 1971,0,84,12,10,14,23.3
+stock,all,G,Shelby GT500,0,84,13,10,14,23.5
+stock,all,G,Chevrolet Corvette Stingray 69,0,84,14,12,16,25.1
+stock,all,G,Chevrolet Corvette C1 1957,0,84,15,14,17,26.8
+stock,all,G,Maserati 3500 GT,0,84,16,14,17,27.1
+stock,all,G,Pontiac Firebird,0,84,17,15,18,28.1
+stock,all,G,Chevrolet Camaro Z-28,0,84,18,17,19,30.3
+stock,all,G,Mercedes-Benz 300 SL Gullwing,0,84,19,18,19,30.9
+stock,enter,A,Chrysler ME FOUR-TWELVE,0,23,1,1,2,0.0
+stock,enter,A,Saleen S7 Twin-Turbo,0,23,2,1,4,1.1
+stock,enter,A,Koenigsegg CC8S,0,23,3,2,5,2.1
+stock,enter,A,Cadillac Cien,0,23,4,2,5,2.2
+stock,enter,A,Koenigsegg CCR,0,23,5,3,7,4.1
+stock,enter,A,McLaren F1,0,23,6,5,11,5.6
+stock,enter,A,McLaren F1 GT,0,23,7,5,11,5.8
+stock,enter,A,Pagani Zonda C12S,0,23,8,6,13,6.5
+stock,enter,A,Pagani Zonda C12S Roadster,0,23,9,6,13,7.0
+stock,enter,A,McLaren F1 LM,0,23,10,6,13,7.4
+stock,enter,A,McLaren F1 GTR,0,23,11,6,13,7.7
+stock,enter,A,Edonis,0,23,12,8,14,8.3
+stock,enter,A,Ferrari Enzo,0,23,13,8,14,8.4
+stock,enter,A,Maserati MC12,0,23,14,12,15,10.5
+stock,enter,A,Audi A4 Touring Car,0,23,15,14,19,12.2
+stock,enter,A,Lamborghini Murciélago Coupe,0,23,16,15,19,12.9
+stock,enter,A,Mercedes-Benz CLK GTR,0,23,17,15,19,13.0
+stock,enter,A,Mercedes-Benz SLR McLaren,0,23,18,15,19,13.3
+stock,enter,A,Lamborghini Murciélago Roadster,0,23,19,15,19,14.1
+stock,enter,B,Farboud Supercharged GTS Prototype 2005,0,26,1,1,8,0.0
+stock,enter,B,Dodge Viper SRT-10 Coupe,0,26,2,1,11,0.4
+stock,enter,B,Volkswagen W12 Coupe,0,26,3,1,11,0.4
+stock,enter,B,Ferrari F40,0,26,4,1,11,0.6
+stock,enter,B,Chevrolet Corvette Z06 Coupe,0,26,5,1,11,0.8
+stock,enter,B,RUF Rturbo,0,26,6,1,13,1.3
+stock,enter,B,Dodge Viper SRT 10,0,26,7,1,14,1.9
+stock,enter,B,Ford Shelby GR-1 Concept,0,26,8,1,14,2.0
+stock,enter,B,RUF Rt 12,0,26,9,2,16,2.2
+stock,enter,B,Ford Shelby Cobra Concept,0,26,10,2,14,2.2
+stock,enter,B,Ascari KZ1,0,26,11,2,14,2.2
+stock,enter,B,Spyker C8 Spyder T,0,26,12,6,15,2.8
+stock,enter,B,Noble M400,0,26,13,6,15,3.0
+stock,enter,B,Ford GT,0,26,14,7,17,3.5
+stock,enter,B,Jaguar XJ220,0,26,15,12,21,4.9
+stock,enter,B,Lamborghini Diablo GT,0,26,16,14,22,5.2
+stock,enter,B,Lamborghini Gallardo SE,0,26,17,14,23,5.5
+stock,enter,B,Noble M12 GTO-3R,0,26,18,15,23,5.9
+stock,enter,B,Ferrari F430,0,26,19,15,24,6.2
+stock,enter,B,Lamborghini Gallardo Coupe,0,26,20,15,25,6.3
+stock,enter,B,Noble M14,0,26,21,15,25,6.3
+stock,enter,B,Mercedes-Benz CLK DTM AMG,0,26,22,16,25,7.0
+stock,enter,B,Ferrari F430 Spider,0,26,23,17,25,7.6
+stock,enter,B,Ferrari Challenge Stradale,0,26,24,19,25,8.1
+stock,enter,B,Caterham CSR 260,0,26,25,20,25,8.4
+stock,enter,C,TVR T440R,0,22,1,1,1,0.0
+stock,enter,C,TVR Sagaris,0,22,2,2,3,2.6
+stock,enter,C,TVR Tuscan S,0,22,3,2,4,4.4
+stock,enter,C,Chevrolet Corvette C6 Coupe,0,22,4,3,10,6.1
+stock,enter,C,Chevrolet Corvette C6 Convertible,0,22,5,4,11,6.6
+stock,enter,C,Lamborghini Gallardo Spyder,0,22,6,4,13,7.4
+stock,enter,C,Ferrari 288 GTO,0,22,7,4,13,7.7
+stock,enter,C,Spyker C8 Spyder,0,22,8,4,13,7.8
+stock,enter,C,Ferrari 575M Maranello,0,22,9,4,14,8.1
+stock,enter,C,Spyker C8 Laviolette,0,22,10,4,14,8.1
+stock,enter,C,Ferrari 612 Scaglietti,0,22,11,5,15,8.5
+stock,enter,C,Volkswagen W12 Roadster,0,22,12,6,17,9.1
+stock,enter,C,Alfa Romeo 8c Competizione,0,22,13,6,17,9.4
+stock,enter,C,Mercedes-Benz SL 65 AMG,0,22,14,9,18,10.1
+stock,enter,C,Aston Martin Vanquish S,0,22,15,11,18,10.6
+stock,enter,C,Ferrari 512 TR,0,22,16,12,18,10.9
+stock,enter,C,Chrysler Firepower Concept car,0,22,17,12,18,11.1
+stock,enter,C,Lotus Sport Exige 240R,0,22,18,14,18,12.3
+stock,enter,D,Ford Mustang GT-R Concept,0,23,1,1,1,0.0
+stock,enter,D,RUF RGT,0,23,2,2,5,2.4
+stock,enter,D,RUF RK Spyder,0,23,3,2,5,2.7
+stock,enter,D,Lamborghini Countach 25th Anniversary,0,23,4,2,7,3.5
+stock,enter,D,Cadillac Sixteen,0,23,5,2,9,4.4
+stock,enter,D,Aston Martin DB7 Zagato,0,23,6,4,9,4.9
+stock,enter,D,Holden Efijy Concept,0,23,7,4,10,5.0
+stock,enter,D,Aston Martin DB9 Coupe,0,23,8,5,13,5.7
+stock,enter,D,Aston Martin V8 Vantage,0,23,9,5,13,6.0
+stock,enter,D,Lotus Esprit V8,0,23,10,8,14,7.1
+stock,enter,D,Aston Martin DB9 Volante,0,23,11,8,15,7.6
+stock,enter,D,Audi RS4 quattro Saloon,0,23,12,8,15,7.6
+stock,enter,D,Cadillac XLR-V,0,23,13,8,15,7.8
+stock,enter,D,Maserati GranSport,0,23,14,10,19,9.0
+stock,enter,D,Wiesmann Roadster MF3,0,23,15,11,19,9.3
+stock,enter,D,Mercedes-Benz CLS 55 AMG,0,23,16,14,20,10.4
+stock,enter,D,Cadillac CTS-V,0,23,17,14,20,10.5
+stock,enter,D,Maserati Spyder Cambiocorsa,0,23,18,14,20,10.6
+stock,enter,D,Maserati Spyder 90th Anniversary,0,23,19,14,22,11.2
+stock,enter,D,Jaguar XKR Coupe,0,23,20,16,24,11.9
+stock,enter,D,Chrysler Crossfire SRT6 Coupe,0,23,21,19,26,12.9
+stock,enter,D,Mercedes-Benz SLK 55 AMG,0,23,22,19,26,12.9
+stock,enter,D,Chrysler 300C SRT-8,0,23,23,20,26,13.9
+stock,enter,D,Chrysler Crossfire SRT6 Roadster,0,23,24,20,26,13.9
+stock,enter,D,Lotus Elise R,0,23,25,21,26,14.5
+stock,enter,D,Mercedes-Benz CLK 55 AMG,0,23,26,21,26,15.1
+stock,enter,E,NISSAN Skyline GTR R34,0,25,1,1,1,0.0
+stock,enter,E,NISSAN 350Z NISMO S-Tune,0,25,2,2,8,3.3
+stock,enter,E,Pontiac GTO,0,25,3,2,8,3.5
+stock,enter,E,Ford Mustang GT Convertible,0,25,4,2,8,3.6
+stock,enter,E,Ford Mustang GT Coupe,0,25,4,2,8,3.6
+stock,enter,E,NISSAN 350Z Coupe,0,25,6,2,8,4.8
+stock,enter,E,Audi S6,0,25,7,2,9,5.0
+stock,enter,E,Audi A6 4.2 quattro,0,25,8,2,9,5.2
+stock,enter,E,NISSAN 350Z Roadster 2004,0,25,9,7,12,6.9
+stock,enter,E,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",0,25,10,9,13,7.6
+stock,enter,E,Lexus LS 460 L,0,25,11,9,14,8.6
+stock,enter,E,Jaguar XK Coupe,0,25,12,9,14,8.9
+stock,enter,E,Audi S4 Cabriolet,0,25,13,10,14,9.2
+stock,enter,E,Jaguar XK Convertible,0,25,14,11,15,10.4
+stock,enter,E,Lexus GS 450h,0,25,15,14,16,11.4
+stock,enter,E,Lexus IS 350,0,25,16,15,16,13.1
+stock,enter,F,Audi TT quattro sport,0,22,1,1,4,0.0
+stock,enter,F,Lexus LS 600h L,0,22,2,1,4,0.0
+stock,enter,F,Alfa Romeo GT 240 hp,0,22,3,1,4,0.1
+stock,enter,F,Saturn Curve,0,22,4,1,5,1.6
+stock,enter,F,Lexus SC 430,0,22,5,4,5,2.2
+stock,enter,F,Audi A3 3.2 quattro DSG,0,22,6,6,7,4.7
+stock,enter,F,Volkswagen Golf R32,0,22,7,6,8,6.7
+stock,enter,F,Saturn Sky,0,22,8,7,8,7.8
+stock,enter,F,Pontiac Solstice,0,22,9,9,10,12.7
+stock,enter,F,Chevrolet SSR,0,22,10,9,10,14.1
+stock,enter,G,Shelby Cobra Daytona Coupe,0,19,1,1,1,0.0
+stock,enter,G,Lamborghini Miura P400SV,0,19,2,2,3,7.5
+stock,enter,G,Ferrari 250 GTO,0,19,3,2,3,8.5
+stock,enter,G,Dodge Challenger RT,0,19,4,4,6,15.2
+stock,enter,G,Aston Martin DB4 GT Zagato,0,19,5,4,7,15.8
+stock,enter,G,Ferrari 308 GTS Quattrovalvole,0,19,6,4,8,17.1
+stock,enter,G,Dodge Charger Super Bee,0,19,7,6,10,18.2
+stock,enter,G,AC 289,0,19,8,6,11,19.2
+stock,enter,G,Ferrari Dino 246 GTS,0,19,9,7,11,20.3
+stock,enter,G,Jaguar Type E Coupe,0,19,10,7,11,20.4
+stock,enter,G,Ferrari Dino 246 GT,0,19,11,8,12,20.6
+stock,enter,G,Shelby GT500,0,19,12,11,14,23.0
+stock,enter,G,Chevrolet Corvette Stingray Convertible 1971,0,19,13,12,14,23.4
+stock,enter,G,Chevrolet Corvette Stingray 69,0,19,14,12,16,25.1
+stock,enter,G,Chevrolet Corvette C1 1957,0,19,15,14,17,26.1
+stock,enter,G,Maserati 3500 GT,0,19,16,14,17,26.4
+stock,enter,G,Pontiac Firebird,0,19,17,15,19,27.8
+stock,enter,G,Chevrolet Camaro Z-28,0,19,18,17,19,30.0
+stock,enter,G,Mercedes-Benz 300 SL Gullwing,0,19,19,17,19,30.0
+stock,fast,A,Chrysler ME FOUR-TWELVE,0,36,1,1,2,0.0
+stock,fast,A,Cadillac Cien,0,36,2,1,4,1.4
+stock,fast,A,Koenigsegg CC8S,0,36,3,2,5,2.6
+stock,fast,A,Saleen S7 Twin-Turbo,0,36,4,2,5,2.8
+stock,fast,A,Koenigsegg CCR,0,36,5,3,6,3.8
+stock,fast,A,McLaren F1 GT,0,36,6,5,7,5.1
+stock,fast,A,McLaren F1,0,36,7,6,7,5.9
+stock,fast,A,Pagani Zonda C12S,0,36,8,8,13,9.4
+stock,fast,A,Pagani Zonda C12S Roadster,0,36,9,8,13,9.9
+stock,fast,A,Edonis,0,36,10,8,13,10.1
+stock,fast,A,McLaren F1 LM,0,36,11,8,13,10.5
+stock,fast,A,McLaren F1 GTR,0,36,12,8,13,10.7
+stock,fast,A,Ferrari Enzo,0,36,13,8,13,11.0
+stock,fast,A,Audi A4 Touring Car,0,36,14,14,17,15.0
+stock,fast,A,Maserati MC12,0,36,15,14,17,15.1
+stock,fast,A,Mercedes-Benz SLR McLaren,0,36,16,14,19,16.6
+stock,fast,A,Lamborghini Murciélago Coupe,0,36,17,14,19,16.9
+stock,fast,A,Mercedes-Benz CLK GTR,0,36,18,16,19,17.7
+stock,fast,A,Lamborghini Murciélago Roadster,0,36,19,16,19,18.6
+stock,fast,All,Chrysler ME FOUR-TWELVE,0,36,1,1,2,0.0
+stock,fast,All,Cadillac Cien,0,36,2,1,4,1.4
+stock,fast,All,Koenigsegg CC8S,0,36,3,2,5,2.6
+stock,fast,All,Saleen S7 Twin-Turbo,0,36,4,2,5,2.8
+stock,fast,All,Koenigsegg CCR,0,36,5,3,6,3.8
+stock,fast,All,McLaren F1 GT,0,36,6,5,7,5.1
+stock,fast,All,McLaren F1,0,36,7,6,7,5.9
+stock,fast,All,Pagani Zonda C12S,0,36,8,8,13,9.4
+stock,fast,All,Pagani Zonda C12S Roadster,0,36,9,8,13,9.9
+stock,fast,All,Edonis,0,36,10,8,14,10.1
+stock,fast,All,McLaren F1 LM,0,36,11,8,14,10.5
+stock,fast,All,McLaren F1 GTR,0,36,12,8,15,10.7
+stock,fast,All,Ferrari Enzo,0,36,13,8,15,11.0
+stock,fast,All,TVR T440R,0,36,14,10,17,12.1
+stock,fast,All,Volkswagen W12 Coupe,0,36,15,12,21,12.8
+stock,fast,All,Farboud Supercharged GTS Prototype 2005,0,36,16,14,28,14.0
+stock,fast,All,Ford Shelby GR-1 Concept,0,36,17,14,25,14.3
+stock,fast,All,RUF Rturbo,0,36,18,15,26,14.5
+stock,fast,All,Dodge Viper SRT-10 Coupe,0,36,19,15,27,14.9
+stock,fast,All,Ferrari F40,0,36,20,15,27,15.0
+stock,fast,All,Audi A4 Touring Car,0,36,21,15,27,15.0
+stock,fast,All,Maserati MC12,0,36,22,16,27,15.1
+stock,fast,All,Chevrolet Corvette Z06 Coupe,0,36,23,16,28,15.2
+stock,fast,All,Ford Shelby Cobra Concept,0,36,24,16,32,16.0
+stock,fast,All,RUF Rt 12,0,36,25,16,33,16.3
+stock,fast,All,Mercedes-Benz SLR McLaren,0,36,26,18,35,16.6
+stock,fast,All,Lamborghini Murciélago Coupe,0,36,27,19,35,16.9
+stock,fast,All,Ascari KZ1,0,36,28,23,37,17.4
+stock,fast,All,Spyker C8 Spyder T,0,36,29,24,37,17.7
+stock,fast,All,Mercedes-Benz CLK GTR,0,36,30,24,37,17.7
+stock,fast,All,TVR Sagaris,0,36,31,24,38,18.0
+stock,fast,All,Dodge Viper SRT 10,0,36,32,24,38,18.1
+stock,fast,All,Jaguar XJ220,0,36,33,25,38,18.4
+stock,fast,All,Lamborghini Murciélago Roadster,0,36,34,26,38,18.6
+stock,fast,All,Lamborghini Diablo GT,0,36,35,26,38,18.6
+stock,fast,All,Ford GT,0,36,36,28,39,19.2
+stock,fast,All,TVR Tuscan S,0,36,37,28,40,19.3
+stock,fast,All,Noble M400,0,36,38,31,45,20.2
+stock,fast,All,Mercedes-Benz CLK DTM AMG,0,36,39,36,49,21.1
+stock,fast,All,Lamborghini Gallardo SE,0,36,40,37,53,21.7
+stock,fast,All,Ferrari 575M Maranello,0,36,41,38,54,21.9
+stock,fast,All,Ferrari F430,0,36,42,38,54,22.0
+stock,fast,All,Ford Mustang GT-R Concept,0,36,43,38,56,22.2
+stock,fast,All,Lamborghini Gallardo Coupe,0,36,44,38,56,22.5
+stock,fast,All,Noble M14,0,36,45,38,57,22.6
+stock,fast,All,Ferrari 612 Scaglietti,0,36,46,39,57,22.6
+stock,fast,All,Lamborghini Gallardo Spyder,0,36,47,39,58,22.7
+stock,fast,All,Chevrolet Corvette C6 Coupe,0,36,48,39,58,22.8
+stock,fast,All,Chevrolet Corvette C6 Convertible,0,36,49,39,59,23.0
+stock,fast,All,Ferrari 288 GTO,0,36,50,40,62,23.7
+stock,fast,All,Ferrari F430 Spider,0,36,51,40,63,23.9
+stock,fast,All,Spyker C8 Spyder,0,36,52,40,64,23.9
+stock,fast,All,Aston Martin Vanquish S,0,36,53,40,64,24.0
+stock,fast,All,Spyker C8 Laviolette,0,36,54,41,64,24.3
+stock,fast,All,Shelby Cobra Daytona Coupe,0,36,55,43,67,24.5
+stock,fast,All,Cadillac Sixteen,0,36,56,43,65,24.6
+stock,fast,All,RUF RGT,0,36,57,45,65,25.0
+stock,fast,All,Alfa Romeo 8c Competizione,0,36,58,47,65,25.1
+stock,fast,All,Noble M12 GTO-3R,0,36,59,49,67,25.4
+stock,fast,All,Ferrari Challenge Stradale,0,36,60,50,68,25.5
+stock,fast,All,RUF RK Spyder,0,36,61,50,68,25.6
+stock,fast,All,Ferrari 512 TR,0,36,62,50,68,25.8
+stock,fast,All,Lamborghini Countach 25th Anniversary,0,36,63,51,68,26.3
+stock,fast,All,Aston Martin DB7 Zagato,0,36,64,52,68,26.4
+stock,fast,All,Volkswagen W12 Roadster,0,36,65,55,68,26.9
+stock,fast,All,Aston Martin DB9 Coupe,0,36,66,59,70,27.7
+stock,fast,All,Holden Efijy Concept,0,36,67,58,70,27.7
+stock,fast,All,Aston Martin V8 Vantage,0,36,68,60,70,28.0
+stock,fast,All,Chrysler Firepower Concept car,0,36,69,66,71,29.5
+stock,fast,All,Aston Martin DB9 Volante,0,36,70,66,72,30.0
+stock,fast,All,Lotus Esprit V8,0,36,71,69,74,31.6
+stock,fast,All,Mercedes-Benz SL 65 AMG,0,36,72,70,74,32.0
+stock,fast,All,Maserati GranSport,0,36,73,71,76,32.8
+stock,fast,All,Caterham CSR 260,0,36,74,71,80,33.7
+stock,fast,All,Maserati Spyder Cambiocorsa,0,36,75,73,81,34.8
+stock,fast,All,Cadillac XLR-V,0,36,76,73,82,35.4
+stock,fast,All,Lotus Sport Exige 240R,0,36,77,74,82,35.5
+stock,fast,All,Maserati Spyder 90th Anniversary,0,36,78,74,84,35.8
+stock,fast,All,Audi RS4 quattro Saloon,0,36,79,74,85,36.3
+stock,fast,All,Lamborghini Miura P400SV,0,36,80,74,85,36.3
+stock,fast,All,Cadillac CTS-V,0,36,81,75,86,37.0
+stock,fast,All,Ferrari 250 GTO,0,36,82,76,87,37.9
+stock,fast,All,NISSAN Skyline GTR R34,0,36,83,78,88,38.2
+stock,fast,All,Wiesmann Roadster MF3,0,36,84,78,88,38.3
+stock,fast,All,Mercedes-Benz CLS 55 AMG,0,36,85,79,88,38.7
+stock,fast,All,Chrysler 300C SRT-8,0,36,86,81,88,39.1
+stock,fast,All,Jaguar XKR Coupe,0,36,87,82,93,40.3
+stock,fast,All,Chrysler Crossfire SRT6 Coupe,0,36,88,83,96,40.9
+stock,fast,All,Mercedes-Benz SLK 55 AMG,0,36,89,87,99,42.1
+stock,fast,All,Pontiac GTO,0,36,90,87,99,42.1
+stock,fast,All,NISSAN 350Z NISMO S-Tune,0,36,91,87,99,42.4
+stock,fast,All,Mercedes-Benz CLK 55 AMG,0,36,92,87,100,43.0
+stock,fast,All,Chrysler Crossfire SRT6 Roadster,0,36,93,87,100,43.0
+stock,fast,All,Ford Mustang GT Convertible,0,36,94,88,101,43.4
+stock,fast,All,Ford Mustang GT Coupe,0,36,94,88,101,43.4
+stock,fast,All,NISSAN 350Z Coupe,0,36,96,88,103,43.6
+stock,fast,All,Audi TT quattro sport,0,36,97,89,103,44.1
+stock,fast,All,Audi A6 4.2 quattro,0,36,98,89,103,44.1
+stock,fast,All,Audi S6,0,36,99,89,103,44.6
+stock,fast,All,Lotus Elise R,0,36,100,93,107,45.9
+stock,fast,All,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",0,36,101,94,108,46.3
+stock,fast,All,Alfa Romeo GT 240 hp,0,36,102,96,108,46.4
+stock,fast,All,NISSAN 350Z Roadster 2004,0,36,103,96,108,46.4
+stock,fast,All,Saturn Curve,0,36,104,100,112,47.5
+stock,fast,All,Jaguar XK Coupe,0,36,105,100,112,48.2
+stock,fast,All,Audi S4 Cabriolet,0,36,106,100,112,48.3
+stock,fast,All,Lexus SC 430,0,36,107,100,112,48.5
+stock,fast,All,Aston Martin DB4 GT Zagato,0,36,108,101,112,48.8
+stock,fast,All,Ferrari 308 GTS Quattrovalvole,0,36,109,104,113,49.4
+stock,fast,All,Dodge Challenger RT,0,36,110,104,114,49.7
+stock,fast,All,Jaguar XK Convertible,0,36,111,104,114,49.8
+stock,fast,All,Audi A3 3.2 quattro DSG,0,36,112,104,115,50.4
+stock,fast,All,Dodge Charger Super Bee,0,36,113,109,118,52.1
+stock,fast,All,Lexus LS 600h L,0,36,114,110,119,52.6
+stock,fast,All,Jaguar Type E Coupe,0,36,115,112,119,52.9
+stock,fast,All,Volkswagen Golf R32,0,36,116,113,119,53.4
+stock,fast,All,Ferrari Dino 246 GTS,0,36,117,113,120,53.8
+stock,fast,All,Ferrari Dino 246 GT,0,36,118,113,121,54.4
+stock,fast,All,Lexus LS 460 L,0,36,119,114,122,55.5
+stock,fast,All,AC 289,0,36,120,117,123,56.4
+stock,fast,All,Lexus IS 350,0,36,121,118,123,56.9
+stock,fast,All,Lexus GS 450h,0,36,122,119,124,58.1
+stock,fast,All,Saturn Sky,0,36,123,120,125,58.7
+stock,fast,All,Shelby GT500,0,36,124,122,126,60.4
+stock,fast,All,Maserati 3500 GT,0,36,125,123,126,61.7
+stock,fast,All,Chevrolet Corvette C1 1957,0,36,126,124,128,63.5
+stock,fast,All,Chevrolet Corvette Stingray Convertible 1971,0,36,127,126,129,66.2
+stock,fast,All,Chevrolet Corvette Stingray 69,0,36,128,126,130,66.7
+stock,fast,All,Mercedes-Benz 300 SL Gullwing,0,36,129,127,133,69.0
+stock,fast,All,Pontiac Firebird,0,36,130,128,133,69.7
+stock,fast,All,Pontiac Solstice,0,36,131,129,133,70.2
+stock,fast,All,Chevrolet Camaro Z-28,0,36,132,129,133,71.8
+stock,fast,All,Chevrolet SSR,0,36,133,129,133,72.0
+stock,fast,B,Volkswagen W12 Coupe,0,36,1,1,6,0.0
+stock,fast,B,Farboud Supercharged GTS Prototype 2005,0,36,2,1,10,1.1
+stock,fast,B,Ford Shelby GR-1 Concept,0,36,3,1,9,1.3
+stock,fast,B,RUF Rturbo,0,36,4,1,9,1.5
+stock,fast,B,Dodge Viper SRT-10 Coupe,0,36,5,1,9,1.9
+stock,fast,B,Ferrari F40,0,36,6,1,9,2.0
+stock,fast,B,Chevrolet Corvette Z06 Coupe,0,36,7,2,10,2.2
+stock,fast,B,Ford Shelby Cobra Concept,0,36,8,2,12,2.9
+stock,fast,B,RUF Rt 12,0,36,9,2,13,3.1
+stock,fast,B,Ascari KZ1,0,36,10,7,15,4.1
+stock,fast,B,Spyker C8 Spyder T,0,36,11,8,15,4.3
+stock,fast,B,Dodge Viper SRT 10,0,36,12,8,16,4.7
+stock,fast,B,Jaguar XJ220,0,36,13,9,16,5.0
+stock,fast,B,Lamborghini Diablo GT,0,36,14,10,16,5.2
+stock,fast,B,Ford GT,0,36,15,10,17,5.7
+stock,fast,B,Noble M400,0,36,16,12,21,6.6
+stock,fast,B,Mercedes-Benz CLK DTM AMG,0,36,17,15,21,7.4
+stock,fast,B,Lamborghini Gallardo SE,0,36,18,16,22,7.9
+stock,fast,B,Ferrari F430,0,36,19,16,22,8.2
+stock,fast,B,Lamborghini Gallardo Coupe,0,36,20,16,22,8.6
+stock,fast,B,Noble M14,0,36,21,16,22,8.7
+stock,fast,B,Ferrari F430 Spider,0,36,22,18,24,9.9
+stock,fast,B,Noble M12 GTO-3R,0,36,23,22,24,11.2
+stock,fast,B,Ferrari Challenge Stradale,0,36,24,22,24,11.3
+stock,fast,B,Caterham CSR 260,0,36,25,25,25,18.5
+stock,fast,C,TVR T440R,0,36,1,1,1,0.0
+stock,fast,C,TVR Sagaris,0,36,2,2,3,5.3
+stock,fast,C,TVR Tuscan S,0,36,3,2,3,6.4
+stock,fast,C,Ferrari 575M Maranello,0,36,4,4,12,8.7
+stock,fast,C,Ferrari 612 Scaglietti,0,36,5,4,12,9.4
+stock,fast,C,Lamborghini Gallardo Spyder,0,36,6,4,13,9.4
+stock,fast,C,Chevrolet Corvette C6 Coupe,0,36,7,4,13,9.5
+stock,fast,C,Chevrolet Corvette C6 Convertible,0,36,8,4,13,9.7
+stock,fast,C,Ferrari 288 GTO,0,36,9,4,14,10.3
+stock,fast,C,Spyker C8 Spyder,0,36,10,4,14,10.5
+stock,fast,C,Aston Martin Vanquish S,0,36,11,4,14,10.6
+stock,fast,C,Spyker C8 Laviolette,0,36,12,4,14,10.8
+stock,fast,C,Alfa Romeo 8c Competizione,0,36,13,6,15,11.6
+stock,fast,C,Ferrari 512 TR,0,36,14,9,15,12.2
+stock,fast,C,Volkswagen W12 Roadster,0,36,15,13,15,13.1
+stock,fast,C,Chrysler Firepower Concept car,0,36,16,16,16,15.5
+stock,fast,C,Mercedes-Benz SL 65 AMG,0,36,17,17,17,17.8
+stock,fast,C,Lotus Sport Exige 240R,0,36,18,18,18,20.8
+stock,fast,D,Ford Mustang GT-R Concept,0,36,1,1,2,0.0
+stock,fast,D,Cadillac Sixteen,0,36,2,1,6,2.0
+stock,fast,D,RUF RGT,0,36,3,2,6,2.3
+stock,fast,D,RUF RK Spyder,0,36,4,2,9,2.8
+stock,fast,D,Lamborghini Countach 25th Anniversary,0,36,5,2,9,3.4
+stock,fast,D,Aston Martin DB7 Zagato,0,36,6,2,9,3.4
+stock,fast,D,Aston Martin DB9 Coupe,0,36,7,4,10,4.5
+stock,fast,D,Holden Efijy Concept,0,36,8,4,10,4.6
+stock,fast,D,Aston Martin V8 Vantage,0,36,9,4,10,4.8
+stock,fast,D,Aston Martin DB9 Volante,0,36,10,7,11,6.5
+stock,fast,D,Lotus Esprit V8,0,36,11,10,12,7.7
+stock,fast,D,Maserati GranSport,0,36,12,11,14,8.7
+stock,fast,D,Maserati Spyder Cambiocorsa,0,36,13,12,17,10.3
+stock,fast,D,Cadillac XLR-V,0,36,14,12,17,10.8
+stock,fast,D,Maserati Spyder 90th Anniversary,0,36,15,13,18,11.1
+stock,fast,D,Audi RS4 quattro Saloon,0,36,16,13,19,11.6
+stock,fast,D,Cadillac CTS-V,0,36,17,13,20,12.2
+stock,fast,D,Wiesmann Roadster MF3,0,36,18,15,22,13.2
+stock,fast,D,Mercedes-Benz CLS 55 AMG,0,36,19,16,22,13.5
+stock,fast,D,Chrysler 300C SRT-8,0,36,20,17,22,13.9
+stock,fast,D,Jaguar XKR Coupe,0,36,21,18,25,14.9
+stock,fast,D,Chrysler Crossfire SRT6 Coupe,0,36,22,18,25,15.3
+stock,fast,D,Mercedes-Benz SLK 55 AMG,0,36,23,21,25,16.3
+stock,fast,D,Mercedes-Benz CLK 55 AMG,0,36,24,21,25,17.0
+stock,fast,D,Chrysler Crossfire SRT6 Roadster,0,36,25,21,26,17.1
+stock,fast,D,Lotus Elise R,0,36,26,25,26,19.4
+stock,fast,E,NISSAN Skyline GTR R34,0,36,1,1,1,0.0
+stock,fast,E,Pontiac GTO,0,36,2,2,8,2.8
+stock,fast,E,NISSAN 350Z NISMO S-Tune,0,36,3,2,8,3.0
+stock,fast,E,Ford Mustang GT Convertible,0,36,4,2,9,3.8
+stock,fast,E,Ford Mustang GT Coupe,0,36,4,2,9,3.8
+stock,fast,E,NISSAN 350Z Coupe,0,36,6,2,10,3.9
+stock,fast,E,Audi A6 4.2 quattro,0,36,7,2,10,4.3
+stock,fast,E,Audi S6,0,36,8,2,10,4.6
+stock,fast,E,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",0,36,9,4,12,5.8
+stock,fast,E,NISSAN 350Z Roadster 2004,0,36,10,6,12,5.9
+stock,fast,E,Jaguar XK Coupe,0,36,11,9,13,7.2
+stock,fast,E,Audi S4 Cabriolet,0,36,12,9,13,7.3
+stock,fast,E,Jaguar XK Convertible,0,36,13,11,13,8.4
+stock,fast,E,Lexus LS 460 L,0,36,14,14,16,12.5
+stock,fast,E,Lexus IS 350,0,36,15,14,16,13.5
+stock,fast,E,Lexus GS 450h,0,36,16,14,16,14.4
+stock,fast,F,Audi TT quattro sport,0,36,1,1,2,0.0
+stock,fast,F,Alfa Romeo GT 240 hp,0,36,2,1,4,1.6
+stock,fast,F,Saturn Curve,0,36,3,2,5,2.4
+stock,fast,F,Lexus SC 430,0,36,4,2,5,3.0
+stock,fast,F,Audi A3 3.2 quattro DSG,0,36,5,3,6,4.3
+stock,fast,F,Lexus LS 600h L,0,36,6,5,7,5.9
+stock,fast,F,Volkswagen Golf R32,0,36,7,6,7,6.4
+stock,fast,F,Saturn Sky,0,36,8,8,8,10.1
+stock,fast,F,Pontiac Solstice,0,36,9,9,10,18.1
+stock,fast,F,Chevrolet SSR,0,36,10,9,10,19.4
+stock,fast,G,Shelby Cobra Daytona Coupe,0,36,1,1,1,0.0
+stock,fast,G,Lamborghini Miura P400SV,0,36,2,2,3,9.5
+stock,fast,G,Ferrari 250 GTO,0,36,3,2,3,10.8
+stock,fast,G,Aston Martin DB4 GT Zagato,0,36,4,4,6,19.5
+stock,fast,G,Ferrari 308 GTS Quattrovalvole,0,36,5,4,7,20.0
+stock,fast,G,Dodge Challenger RT,0,36,6,4,7,20.2
+stock,fast,G,Dodge Charger Super Bee,0,36,7,5,10,22.2
+stock,fast,G,Jaguar Type E Coupe,0,36,8,7,10,22.8
+stock,fast,G,Ferrari Dino 246 GTS,0,36,9,7,11,23.5
+stock,fast,G,Ferrari Dino 246 GT,0,36,10,7,11,24.0
+stock,fast,G,AC 289,0,36,11,9,11,25.6
+stock,fast,G,Shelby GT500,0,36,12,12,14,28.8
+stock,fast,G,Maserati 3500 GT,0,36,13,12,14,29.9
+stock,fast,G,Chevrolet Corvette C1 1957,0,36,14,12,16,31.3
+stock,fast,G,Chevrolet Corvette Stingray Convertible 1971,0,36,15,14,17,33.4
+stock,fast,G,Chevrolet Corvette Stingray 69,0,36,16,14,18,33.9
+stock,fast,G,Mercedes-Benz 300 SL Gullwing,0,36,17,15,19,35.7
+stock,fast,G,Pontiac Firebird,0,36,18,16,19,36.3
+stock,fast,G,Chevrolet Camaro Z-28,0,36,19,17,19,38.0
+stock,twisty,A,Saleen S7 Twin-Turbo,0,31,1,1,3,0.0
+stock,twisty,A,Chrysler ME FOUR-TWELVE,0,31,2,1,3,0.4
+stock,twisty,A,Koenigsegg CC8S,0,31,3,2,4,2.2
+stock,twisty,A,Cadillac Cien,0,31,4,2,4,3.1
+stock,twisty,A,Koenigsegg CCR,0,31,5,5,11,5.3
+stock,twisty,A,Pagani Zonda C12S,0,31,6,5,11,5.3
+stock,twisty,A,Pagani Zonda C12S Roadster,0,31,7,5,12,5.7
+stock,twisty,A,McLaren F1 LM,0,31,8,5,12,5.9
+stock,twisty,A,McLaren F1,0,31,9,5,13,6.2
+stock,twisty,A,McLaren F1 GTR,0,31,10,5,13,6.3
+stock,twisty,A,McLaren F1 GT,0,31,11,5,14,6.9
+stock,twisty,A,Ferrari Enzo,0,31,12,7,14,7.6
+stock,twisty,A,Edonis,0,31,13,9,14,8.1
+stock,twisty,A,Maserati MC12,0,31,14,11,15,8.9
+stock,twisty,A,Audi A4 Touring Car,0,31,15,14,19,11.0
+stock,twisty,A,Mercedes-Benz CLK GTR,0,31,16,15,19,11.2
+stock,twisty,A,Lamborghini Murciélago Coupe,0,31,17,15,19,11.5
+stock,twisty,A,Mercedes-Benz SLR McLaren,0,31,18,15,19,12.3
+stock,twisty,A,Lamborghini Murciélago Roadster,0,31,19,15,19,12.5
+stock,twisty,All,Saleen S7 Twin-Turbo,0,31,1,1,3,0.0
+stock,twisty,All,Chrysler ME FOUR-TWELVE,0,31,2,1,3,0.4
+stock,twisty,All,Koenigsegg CC8S,0,31,3,2,4,2.2
+stock,twisty,All,Cadillac Cien,0,31,4,2,4,3.1
+stock,twisty,All,Koenigsegg CCR,0,31,5,5,12,5.3
+stock,twisty,All,Pagani Zonda C12S,0,31,6,5,12,5.3
+stock,twisty,All,Pagani Zonda C12S Roadster,0,31,7,5,16,5.7
+stock,twisty,All,McLaren F1 LM,0,31,8,5,16,5.9
+stock,twisty,All,McLaren F1,0,31,9,5,18,6.2
+stock,twisty,All,McLaren F1 GTR,0,31,10,5,19,6.3
+stock,twisty,All,McLaren F1 GT,0,31,11,5,22,6.9
+stock,twisty,All,Dodge Viper SRT-10 Coupe,0,31,12,5,23,7.3
+stock,twisty,All,Farboud Supercharged GTS Prototype 2005,0,31,13,7,25,7.5
+stock,twisty,All,Ferrari Enzo,0,31,14,7,25,7.6
+stock,twisty,All,Chevrolet Corvette Z06 Coupe,0,31,15,7,25,7.7
+stock,twisty,All,Ferrari F40,0,31,16,7,25,7.8
+stock,twisty,All,Dodge Viper SRT 10,0,31,17,9,27,8.1
+stock,twisty,All,Edonis,0,31,18,9,27,8.1
+stock,twisty,All,TVR T440R,0,31,19,10,30,8.3
+stock,twisty,All,Noble M400,0,31,20,11,31,8.8
+stock,twisty,All,Maserati MC12,0,31,21,11,32,8.9
+stock,twisty,All,TVR Sagaris,0,31,22,11,32,8.9
+stock,twisty,All,Volkswagen W12 Coupe,0,31,23,12,35,9.3
+stock,twisty,All,Ascari KZ1,0,31,24,13,36,9.5
+stock,twisty,All,RUF Rturbo,0,31,25,13,36,9.6
+stock,twisty,All,Caterham CSR 260,0,31,26,17,37,10.0
+stock,twisty,All,RUF Rt 12,0,31,27,17,44,10.2
+stock,twisty,All,Spyker C8 Spyder T,0,31,28,19,38,10.3
+stock,twisty,All,Ford GT,0,31,29,19,39,10.3
+stock,twisty,All,Ford Shelby Cobra Concept,0,31,30,19,39,10.4
+stock,twisty,All,Noble M12 GTO-3R,0,31,31,20,40,10.7
+stock,twisty,All,Audi A4 Touring Car,0,31,32,21,42,11.0
+stock,twisty,All,Ford Shelby GR-1 Concept,0,31,33,23,42,11.1
+stock,twisty,All,Mercedes-Benz CLK GTR,0,31,34,21,42,11.2
+stock,twisty,All,TVR Tuscan S,0,31,35,23,43,11.4
+stock,twisty,All,Lamborghini Murciélago Coupe,0,31,36,24,43,11.5
+stock,twisty,All,Chevrolet Corvette C6 Coupe,0,31,37,26,47,12.2
+stock,twisty,All,Mercedes-Benz SLR McLaren,0,31,38,27,48,12.3
+stock,twisty,All,Lamborghini Murciélago Roadster,0,31,39,29,48,12.5
+stock,twisty,All,Chevrolet Corvette C6 Convertible,0,31,40,31,51,12.9
+stock,twisty,All,Lamborghini Gallardo SE,0,31,41,32,52,13.0
+stock,twisty,All,Ford Mustang GT-R Concept,0,31,42,32,53,13.2
+stock,twisty,All,Mercedes-Benz SL 65 AMG,0,31,43,35,56,13.6
+stock,twisty,All,Noble M14,0,31,44,37,57,13.9
+stock,twisty,All,Lamborghini Gallardo Coupe,0,31,45,37,58,14.0
+stock,twisty,All,Ferrari F430,0,31,46,37,59,14.1
+stock,twisty,All,Jaguar XJ220,0,31,47,37,59,14.2
+stock,twisty,All,Lamborghini Diablo GT,0,31,48,38,59,14.5
+stock,twisty,All,Ferrari 288 GTO,0,31,49,40,63,14.9
+stock,twisty,All,Spyker C8 Spyder,0,31,50,40,64,15.0
+stock,twisty,All,Lamborghini Gallardo Spyder,0,31,51,40,64,15.0
+stock,twisty,All,Spyker C8 Laviolette,0,31,52,41,65,15.3
+stock,twisty,All,Ferrari Challenge Stradale,0,31,53,42,65,15.4
+stock,twisty,All,Ferrari F430 Spider,0,31,54,42,65,15.5
+stock,twisty,All,Lotus Sport Exige 240R,0,31,55,43,65,15.6
+stock,twisty,All,Volkswagen W12 Roadster,0,31,56,43,65,15.8
+stock,twisty,All,Mercedes-Benz CLK DTM AMG,0,31,57,44,65,15.8
+stock,twisty,All,RUF RGT,0,31,58,45,65,16.3
+stock,twisty,All,RUF RK Spyder,0,31,59,46,65,16.3
+stock,twisty,All,Alfa Romeo 8c Competizione,0,31,60,49,66,16.8
+stock,twisty,All,Ferrari 575M Maranello,0,31,61,49,66,16.9
+stock,twisty,All,Ferrari 612 Scaglietti,0,31,62,49,68,17.1
+stock,twisty,All,Chrysler Firepower Concept car,0,31,63,49,68,17.2
+stock,twisty,All,Shelby Cobra Daytona Coupe,0,31,64,50,94,17.3
+stock,twisty,All,Lamborghini Countach 25th Anniversary,0,31,65,52,70,17.5
+stock,twisty,All,Audi RS4 quattro Saloon,0,31,66,60,75,19.1
+stock,twisty,All,Holden Efijy Concept,0,31,67,62,75,19.2
+stock,twisty,All,Aston Martin DB7 Zagato,0,31,68,62,76,19.4
+stock,twisty,All,Ferrari 512 TR,0,31,69,64,76,19.6
+stock,twisty,All,Cadillac XLR-V,0,31,70,65,77,19.8
+stock,twisty,All,Aston Martin Vanquish S,0,31,71,66,77,19.9
+stock,twisty,All,Cadillac Sixteen,0,31,72,66,77,20.3
+stock,twisty,All,Aston Martin DB9 Coupe,0,31,73,66,79,20.5
+stock,twisty,All,Aston Martin V8 Vantage,0,31,74,66,79,21.0
+stock,twisty,All,Lotus Esprit V8,0,31,75,66,79,21.1
+stock,twisty,All,Wiesmann Roadster MF3,0,31,76,68,81,21.6
+stock,twisty,All,NISSAN Skyline GTR R34,0,31,77,70,82,22.2
+stock,twisty,All,Mercedes-Benz CLS 55 AMG,0,31,78,73,82,22.7
+stock,twisty,All,Aston Martin DB9 Volante,0,31,79,73,82,22.9
+stock,twisty,All,Cadillac CTS-V,0,31,80,76,87,23.7
+stock,twisty,All,Maserati GranSport,0,31,81,76,91,23.9
+stock,twisty,All,Jaguar XKR Coupe,0,31,82,77,94,24.6
+stock,twisty,All,Lamborghini Miura P400SV,0,31,83,80,95,25.6
+stock,twisty,All,Maserati Spyder Cambiocorsa,0,31,84,80,95,25.7
+stock,twisty,All,Mercedes-Benz SLK 55 AMG,0,31,85,80,96,25.8
+stock,twisty,All,Ferrari 250 GTO,0,31,86,80,107,25.9
+stock,twisty,All,Maserati Spyder 90th Anniversary,0,31,87,80,97,26.1
+stock,twisty,All,Chrysler Crossfire SRT6 Coupe,0,31,88,81,97,26.3
+stock,twisty,All,Ford Mustang GT Convertible,0,31,89,81,98,26.3
+stock,twisty,All,Ford Mustang GT Coupe,0,31,89,81,98,26.3
+stock,twisty,All,NISSAN 350Z NISMO S-Tune,0,31,91,81,99,26.4
+stock,twisty,All,Lexus LS 600h L,0,31,92,82,99,26.5
+stock,twisty,All,Lotus Elise R,0,31,93,82,101,26.9
+stock,twisty,All,Chrysler Crossfire SRT6 Roadster,0,31,94,82,101,27.0
+stock,twisty,All,Pontiac GTO,0,31,95,83,102,27.2
+stock,twisty,All,Audi S6,0,31,96,85,103,28.3
+stock,twisty,All,Lexus LS 460 L,0,31,97,86,103,28.5
+stock,twisty,All,NISSAN 350Z Coupe,0,31,98,89,104,28.8
+stock,twisty,All,Chrysler 300C SRT-8,0,31,99,91,104,28.9
+stock,twisty,All,Mercedes-Benz CLK 55 AMG,0,31,100,91,106,29.2
+stock,twisty,All,Audi A6 4.2 quattro,0,31,101,93,106,29.2
+stock,twisty,All,Alfa Romeo GT 240 hp,0,31,102,95,106,29.7
+stock,twisty,All,Dodge Challenger RT,0,31,103,96,108,30.1
+stock,twisty,All,Audi TT quattro sport,0,31,104,98,112,31.1
+stock,twisty,All,NISSAN 350Z Roadster 2004,0,31,105,100,112,31.6
+stock,twisty,All,Saturn Curve,0,31,106,100,112,31.7
+stock,twisty,All,Aston Martin DB4 GT Zagato,0,31,107,103,118,32.6
+stock,twisty,All,Lexus GS 450h,0,31,108,103,115,32.7
+stock,twisty,All,Lexus SC 430,0,31,109,104,116,33.4
+stock,twisty,All,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",0,31,110,104,116,33.4
+stock,twisty,All,AC 289,0,31,111,104,120,33.4
+stock,twisty,All,Chevrolet Corvette Stingray Convertible 1971,0,31,112,104,116,33.6
+stock,twisty,All,Jaguar XK Coupe,0,31,113,107,119,34.8
+stock,twisty,All,Dodge Charger Super Bee,0,31,114,109,120,35.3
+stock,twisty,All,Audi S4 Cabriolet,0,31,115,109,120,35.4
+stock,twisty,All,Ferrari 308 GTS Quattrovalvole,0,31,116,109,120,35.6
+stock,twisty,All,Audi A3 3.2 quattro DSG,0,31,117,113,125,36.6
+stock,twisty,All,Jaguar XK Convertible,0,31,118,113,126,37.0
+stock,twisty,All,Chevrolet Corvette Stingray 69,0,31,119,113,126,37.3
+stock,twisty,All,Lexus IS 350,0,31,120,114,126,37.7
+stock,twisty,All,Saturn Sky,0,31,121,117,127,38.7
+stock,twisty,All,Ferrari Dino 246 GTS,0,31,122,117,127,38.9
+stock,twisty,All,Volkswagen Golf R32,0,31,123,117,127,39.0
+stock,twisty,All,Shelby GT500,0,31,124,117,127,39.0
+stock,twisty,All,Ferrari Dino 246 GT,0,31,125,117,127,39.3
+stock,twisty,All,Jaguar Type E Coupe,0,31,126,118,128,39.6
+stock,twisty,All,Pontiac Firebird,0,31,127,121,129,41.4
+stock,twisty,All,Pontiac Solstice,0,31,128,127,131,42.8
+stock,twisty,All,Chevrolet Corvette C1 1957,0,31,129,127,132,43.6
+stock,twisty,All,Chevrolet SSR,0,31,130,128,132,44.4
+stock,twisty,All,Chevrolet Camaro Z-28,0,31,131,128,132,44.4
+stock,twisty,All,Maserati 3500 GT,0,31,132,129,133,45.9
+stock,twisty,All,Mercedes-Benz 300 SL Gullwing,0,31,133,132,133,48.0
+stock,twisty,B,Dodge Viper SRT-10 Coupe,0,31,1,1,7,0.0
+stock,twisty,B,Farboud Supercharged GTS Prototype 2005,0,31,2,1,9,0.2
+stock,twisty,B,Chevrolet Corvette Z06 Coupe,0,31,3,1,9,0.3
+stock,twisty,B,Ferrari F40,0,31,4,1,9,0.4
+stock,twisty,B,Dodge Viper SRT 10,0,31,5,1,11,0.7
+stock,twisty,B,Noble M400,0,31,6,1,15,1.4
+stock,twisty,B,Volkswagen W12 Coupe,0,31,7,1,16,1.8
+stock,twisty,B,Ascari KZ1,0,31,8,2,16,2.1
+stock,twisty,B,RUF Rturbo,0,31,9,2,16,2.1
+stock,twisty,B,Caterham CSR 260,0,31,10,5,16,2.5
+stock,twisty,B,RUF Rt 12,0,31,11,5,19,2.7
+stock,twisty,B,Spyker C8 Spyder T,0,31,12,6,16,2.8
+stock,twisty,B,Ford GT,0,31,13,6,16,2.8
+stock,twisty,B,Ford Shelby Cobra Concept,0,31,14,6,16,2.9
+stock,twisty,B,Noble M12 GTO-3R,0,31,15,6,16,3.2
+stock,twisty,B,Ford Shelby GR-1 Concept,0,31,16,7,17,3.6
+stock,twisty,B,Lamborghini Gallardo SE,0,31,17,16,22,5.3
+stock,twisty,B,Noble M14,0,31,18,17,25,6.1
+stock,twisty,B,Lamborghini Gallardo Coupe,0,31,19,17,25,6.3
+stock,twisty,B,Ferrari F430,0,31,20,17,25,6.4
+stock,twisty,B,Jaguar XJ220,0,31,21,17,25,6.5
+stock,twisty,B,Lamborghini Diablo GT,0,31,22,17,25,6.7
+stock,twisty,B,Ferrari Challenge Stradale,0,31,23,18,25,7.5
+stock,twisty,B,Ferrari F430 Spider,0,31,24,18,25,7.7
+stock,twisty,B,Mercedes-Benz CLK DTM AMG,0,31,25,18,25,8.0
+stock,twisty,C,TVR T440R,0,31,1,1,2,0.0
+stock,twisty,C,TVR Sagaris,0,31,2,1,2,0.5
+stock,twisty,C,TVR Tuscan S,0,31,3,3,6,2.8
+stock,twisty,C,Chevrolet Corvette C6 Coupe,0,31,4,3,6,3.6
+stock,twisty,C,Chevrolet Corvette C6 Convertible,0,31,5,3,9,4.2
+stock,twisty,C,Mercedes-Benz SL 65 AMG,0,31,6,3,12,4.8
+stock,twisty,C,Ferrari 288 GTO,0,31,7,5,16,6.1
+stock,twisty,C,Spyker C8 Spyder,0,31,8,5,16,6.1
+stock,twisty,C,Lamborghini Gallardo Spyder,0,31,9,5,16,6.2
+stock,twisty,C,Spyker C8 Laviolette,0,31,10,6,16,6.4
+stock,twisty,C,Lotus Sport Exige 240R,0,31,11,6,16,6.7
+stock,twisty,C,Volkswagen W12 Roadster,0,31,12,6,16,6.9
+stock,twisty,C,Alfa Romeo 8c Competizione,0,31,13,7,16,7.8
+stock,twisty,C,Ferrari 575M Maranello,0,31,14,7,16,7.9
+stock,twisty,C,Ferrari 612 Scaglietti,0,31,15,7,16,8.1
+stock,twisty,C,Chrysler Firepower Concept car,0,31,16,7,16,8.2
+stock,twisty,C,Ferrari 512 TR,0,31,17,17,18,10.4
+stock,twisty,C,Aston Martin Vanquish S,0,31,18,17,18,10.7
+stock,twisty,D,Ford Mustang GT-R Concept,0,31,1,1,1,0.0
+stock,twisty,D,RUF RGT,0,31,2,2,4,2.8
+stock,twisty,D,RUF RK Spyder,0,31,3,2,4,2.8
+stock,twisty,D,Lamborghini Countach 25th Anniversary,0,31,4,2,8,3.9
+stock,twisty,D,Audi RS4 quattro Saloon,0,31,5,4,12,5.3
+stock,twisty,D,Holden Efijy Concept,0,31,6,4,12,5.3
+stock,twisty,D,Aston Martin DB7 Zagato,0,31,7,4,13,5.5
+stock,twisty,D,Cadillac XLR-V,0,31,8,4,13,5.9
+stock,twisty,D,Cadillac Sixteen,0,31,9,5,13,6.3
+stock,twisty,D,Aston Martin DB9 Coupe,0,31,10,5,15,6.5
+stock,twisty,D,Aston Martin V8 Vantage,0,31,11,5,15,6.9
+stock,twisty,D,Lotus Esprit V8,0,31,12,5,15,7.0
+stock,twisty,D,Wiesmann Roadster MF3,0,31,13,7,17,7.5
+stock,twisty,D,Mercedes-Benz CLS 55 AMG,0,31,14,10,18,8.4
+stock,twisty,D,Aston Martin DB9 Volante,0,31,15,10,18,8.6
+stock,twisty,D,Cadillac CTS-V,0,31,16,13,21,9.3
+stock,twisty,D,Maserati GranSport,0,31,17,13,22,9.5
+stock,twisty,D,Jaguar XKR Coupe,0,31,18,14,24,10.1
+stock,twisty,D,Maserati Spyder Cambiocorsa,0,31,19,16,24,11.1
+stock,twisty,D,Mercedes-Benz SLK 55 AMG,0,31,20,16,24,11.1
+stock,twisty,D,Maserati Spyder 90th Anniversary,0,31,21,16,24,11.5
+stock,twisty,D,Chrysler Crossfire SRT6 Coupe,0,31,22,17,24,11.6
+stock,twisty,D,Lotus Elise R,0,31,23,18,26,12.1
+stock,twisty,D,Chrysler Crossfire SRT6 Roadster,0,31,24,18,26,12.3
+stock,twisty,D,Chrysler 300C SRT-8,0,31,25,23,26,13.9
+stock,twisty,D,Mercedes-Benz CLK 55 AMG,0,31,26,23,26,14.2
+stock,twisty,E,NISSAN Skyline GTR R34,0,31,1,1,1,0.0
+stock,twisty,E,Ford Mustang GT Convertible,0,31,2,2,8,3.3
+stock,twisty,E,Ford Mustang GT Coupe,0,31,2,2,8,3.3
+stock,twisty,E,NISSAN 350Z NISMO S-Tune,0,31,4,2,8,3.4
+stock,twisty,E,Pontiac GTO,0,31,5,2,9,4.1
+stock,twisty,E,Audi S6,0,31,6,2,9,4.9
+stock,twisty,E,Lexus LS 460 L,0,31,7,2,9,5.1
+stock,twisty,E,NISSAN 350Z Coupe,0,31,8,2,9,5.4
+stock,twisty,E,Audi A6 4.2 quattro,0,31,9,5,10,5.7
+stock,twisty,E,NISSAN 350Z Roadster 2004,0,31,10,9,12,7.6
+stock,twisty,E,Lexus GS 450h,0,31,11,10,14,8.5
+stock,twisty,E,"Alfa Romeo Brera 3,2L V6 JTS Q4 Sky View",0,31,12,10,14,9.1
+stock,twisty,E,Jaguar XK Coupe,0,31,13,11,15,10.3
+stock,twisty,E,Audi S4 Cabriolet,0,31,14,12,16,10.7
+stock,twisty,E,Jaguar XK Convertible,0,31,15,13,16,12.1
+stock,twisty,E,Lexus IS 350,0,31,16,14,16,12.7
+stock,twisty,F,Lexus LS 600h L,0,31,1,1,1,0.0
+stock,twisty,F,Alfa Romeo GT 240 hp,0,31,2,2,4,2.6
+stock,twisty,F,Audi TT quattro sport,0,31,3,2,5,3.6
+stock,twisty,F,Saturn Curve,0,31,4,2,5,4.2
+stock,twisty,F,Lexus SC 430,0,31,5,3,5,5.5
+stock,twisty,F,Audi A3 3.2 quattro DSG,0,31,6,6,8,8.0
+stock,twisty,F,Saturn Sky,0,31,7,6,8,9.7
+stock,twisty,F,Volkswagen Golf R32,0,31,8,6,8,9.9
+stock,twisty,F,Pontiac Solstice,0,31,9,9,10,12.9
+stock,twisty,F,Chevrolet SSR,0,31,10,9,10,14.2
+stock,twisty,G,Shelby Cobra Daytona Coupe,0,31,1,1,2,0.0
+stock,twisty,G,Lamborghini Miura P400SV,0,31,2,1,3,7.1
+stock,twisty,G,Ferrari 250 GTO,0,31,3,2,4,7.4
+stock,twisty,G,Dodge Challenger RT,0,31,4,3,5,11.0
+stock,twisty,G,Aston Martin DB4 GT Zagato,0,31,5,4,8,13.1
+stock,twisty,G,AC 289,0,31,6,5,9,13.8
+stock,twisty,G,Chevrolet Corvette Stingray Convertible 1971,0,31,7,5,9,14.0
+stock,twisty,G,Dodge Charger Super Bee,0,31,8,6,10,15.4
+stock,twisty,G,Ferrari 308 GTS Quattrovalvole,0,31,9,6,10,15.7
+stock,twisty,G,Chevrolet Corvette Stingray 69,0,31,10,8,14,17.1
+stock,twisty,G,Ferrari Dino 246 GTS,0,31,11,10,15,18.5
+stock,twisty,G,Shelby GT500,0,31,12,10,15,18.5
+stock,twisty,G,Ferrari Dino 246 GT,0,31,13,10,15,18.8
+stock,twisty,G,Jaguar Type E Coupe,0,31,14,10,15,19.0
+stock,twisty,G,Pontiac Firebird,0,31,15,11,16,20.6
+stock,twisty,G,Chevrolet Corvette C1 1957,0,31,16,15,18,22.5
+stock,twisty,G,Chevrolet Camaro Z-28,0,31,17,16,18,23.2
+stock,twisty,G,Maserati 3500 GT,0,31,18,16,19,24.4
+stock,twisty,G,Mercedes-Benz 300 SL Gullwing,0,31,19,18,19,26.2

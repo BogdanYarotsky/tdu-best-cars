@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Drive Unlimited: the best car for every event</title>
+<meta name="description" content="All 145 cars of Test Drive Unlimited (2006) simulated on the game's own roads and checked against the speedrun records.">
+<style>
+:root{--bg:#f5f3ee;--ink:#1d2321;--soft:#66706c;--line:#dcd8ce;--card:#fff;--link:#1f6f5c}
+@media (prefers-color-scheme:dark){:root{--bg:#151817;--ink:#ecebe6;--soft:#98a19d;--line:#2c3230;--card:#1d2220;--link:#6cc9b0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:27px;line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+h2{font-size:17px;margin:28px 0 6px}
+p{margin:0 0 10px;color:var(--soft)}
+p b{color:var(--ink)}
+.go{display:flex;align-items:center;gap:12px;padding:14px;margin:10px 0;border:1.5px solid var(--link);border-radius:10px;background:var(--card);color:var(--ink);text-decoration:none}
+.go div{flex:1}
+.go b{display:block;color:var(--link);text-decoration:underline;text-underline-offset:3px}
+.go::after{content:"\2192";color:var(--link);font-size:22px;line-height:1}
+.go:hover,.go:active{background:var(--link)}
+.go:hover *,.go:active *,.go:hover::after,.go:active::after{color:var(--bg)}
+.go span{color:var(--soft);font-size:14px}
+.go:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:0 0 10px}
+th{padding:7px 6px 7px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:600;color:var(--soft)}
+td{padding:7px 6px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:last-child{padding-right:0}
+.site a{color:inherit;text-underline-offset:2px}
+</style>
+<main>
+<h1>Test Drive Unlimited: the best car for every event</h1>
+<p><b>245 speedruns checked for their car, 72 videos read second by second (5,223 speedometer readings), 145 cars.</b></p>
+<p>The best cars here are derived mathematically from the game's own physics formulas: tyre grip, engine, gearbox, drag and suspension, for every car and kit on the game's own roads. The record car comes out first in <b>92 of 108</b> car events (in class B, the closest, only 5 of 13).</p>
+<a class="go" href="event-cars.html"><div><b>Best car for each event</b><span>The three quickest for all 120 events, and how sure it is</span></div></a>
+<a class="go" href="ranking.html"><div><b>Every car, quickest first</b><span>By class, on twisty or fast roads, stock or with a kit</span></div></a>
+<a class="go" href="records.html"><div><b>Records beside the simulation</b><span>Where time is left, which runs take short cuts, with videos</span></div></a>
+<h2>The fastest car of each class</h2>
+<p>Average over the game's 84 races and time trials. Prices include the kit.</p>
+<table><tr><th>Class</th><th>Fastest</th><th>Cheaper, no DLC</th></tr><tr><td>A</td><td><b>Saleen S7</b><br>kit 3, $776,000</td><td><b>The same</b><br>kit 1, $636,000<br>4% slower</td></tr><tr><td>B</td><td><b>Farboud GTS</b><br>kit 3, $305,000</td><td><b>Corvette Z06</b><br>kit 2, $141,000<br>2% slower</td></tr><tr><td>C</td><td><b>TVR T440R*</b><br>kit 3, $250,000</td><td><b>Corvette C6 Coupe</b><br>kit 3, $142,000<br>5% slower</td></tr><tr><td>D</td><td><b>RUF RGT*</b><br>kit 3, $295,000</td><td><b>Aston Martin V8 Vantage</b><br>kit 3, $160,000<br>2% slower</td></tr><tr><td>E</td><td><b>Nissan Skyline R34*</b><br>kit 3, $96,000</td><td><b>Pontiac GTO</b><br>kit 3, $82,000<br>2% slower</td></tr><tr><td>F</td><td><b>Lexus LS 600h L*</b><br>kit 3, $153,000</td><td><b>Alfa Romeo GT</b><br>kit 2, $45,000<br>3% slower</td></tr><tr><td>G</td><td><b>Shelby Daytona Coupe</b><br>kit 3, $1,120,000</td><td><b>Lamborghini Miura</b><br>kit 3, $235,000<br>6% slower</td></tr></table>
+<p>* DLC. No known speedrun used the Farboud; most speedrun records of class B, 7 of 13, go to the RUF Rturbo.</p>
+<h2>How it works</h2>
+<p>The driving formulas come from the rebuilt source of the PC version, the cars and roads from the game's disc; none of its files or code are in here. 18 numbers couldn't be read and were set from figures the game shows and from the runs. It drives like a very good player on a clear road: no short cuts, no traffic, nobody ahead. So a record can beat it.</p>
+<p class="site"><a href="https://github.com/BogdanYarotsky/tdu-best-cars">Method, data and code on GitHub</a>. An AI agent can start there too.</p>
+<p class="site">Record times and links: <a href="https://www.speedrun.com/test_drive_unlimited">speedrun.com</a> and its runners, under its <a href="https://www.speedrun.com/pages/leaderboard-data-license">Leaderboard Data License</a>. The cars and the simulated times were added here. A fan project without ads or income, not connected with the makers of the game, the car makers or speedrun.com; all names are trademarks of their owners. No cookies, no tracking; <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub hosts this page and logs visitors’ IP addresses</a>.</p>
+</main>
+</html>
